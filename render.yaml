@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: castle-online
+    runtime: node
+    region: frankfurt
+    plan: 0.5c-512mb
+    buildCommand: "true"
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    autoDeploy: false
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 5
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: DATA_DIR
+        value: /var/data
+      - key: TRUST_PROXY
+        value: "1"
+      - key: SETUP_CODE
+        generateValue: true

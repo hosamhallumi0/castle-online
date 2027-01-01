@@ -1,0 +1,340 @@
+{
+ "s1": {
+  "name": "עגבניות",
+  "unit": "ק״ג",
+  "dep": "super",
+  "price": 7.9,
+  "deal": null
+ },
+ "s2": {
+  "name": "בננות",
+  "unit": "ק״ג",
+  "dep": "super",
+  "price": 8.9,
+  "deal": [
+   2,
+   15
+  ]
+ },
+ "s3": {
+  "name": "חלב 3%",
+  "unit": "1 ליטר",
+  "dep": "super",
+  "price": 7.1,
+  "deal": null
+ },
+ "s4": {
+  "name": "לחם אחיד",
+  "unit": "750 גרם",
+  "dep": "super",
+  "price": 8.2,
+  "deal": null
+ },
+ "s5": {
+  "name": "ביצים L",
+  "unit": "12 יחידות",
+  "dep": "super",
+  "price": 14.5,
+  "deal": null
+ },
+ "s6": {
+  "name": "אורז",
+  "unit": "1 ק״ג",
+  "dep": "super",
+  "price": 9.9,
+  "deal": null
+ },
+ "s7": {
+  "name": "שמן זית",
+  "unit": "750 מ״ל",
+  "dep": "super",
+  "price": 34.9,
+  "deal": null
+ },
+ "s8": {
+  "name": "קפה שחור",
+  "unit": "100 גרם",
+  "dep": "super",
+  "price": 8.5,
+  "deal": null
+ },
+ "s9": {
+  "name": "תפוחים אדומים",
+  "unit": "ק״ג",
+  "dep": "super",
+  "price": 9.9,
+  "deal": null
+ },
+ "s10": {
+  "name": "תפוזים",
+  "unit": "ק״ג",
+  "dep": "super",
+  "price": 5.9,
+  "deal": null
+ },
+ "s11": {
+  "name": "לימונים",
+  "unit": "ק״ג",
+  "dep": "super",
+  "price": 8.9,
+  "deal": null
+ },
+ "s12": {
+  "name": "קוטג׳ 5%",
+  "unit": "250 גרם",
+  "dep": "super",
+  "price": 6.4,
+  "deal": [
+   2,
+   11
+  ]
+ },
+ "s13": {
+  "name": "יוגורט טבעי",
+  "unit": "150 גרם",
+  "dep": "super",
+  "price": 3.5,
+  "deal": null
+ },
+ "s14": {
+  "name": "גבינה צהובה",
+  "unit": "200 גרם",
+  "dep": "super",
+  "price": 16.9,
+  "deal": null
+ },
+ "s15": {
+  "name": "פיתות",
+  "unit": "10 יחידות",
+  "dep": "super",
+  "price": 9.5,
+  "deal": null
+ },
+ "s16": {
+  "name": "פסטה",
+  "unit": "500 גרם",
+  "dep": "super",
+  "price": 5.9,
+  "deal": [
+   3,
+   15
+  ]
+ },
+ "s17": {
+  "name": "רסק עגבניות",
+  "unit": "100 גרם",
+  "dep": "super",
+  "price": 2.9,
+  "deal": null
+ },
+ "s18": {
+  "name": "טונה בשמן",
+  "unit": "140 גרם",
+  "dep": "super",
+  "price": 6.9,
+  "deal": null
+ },
+ "s19": {
+  "name": "קמח לבן",
+  "unit": "1 ק״ג",
+  "dep": "super",
+  "price": 5.2,
+  "deal": null
+ },
+ "s20": {
+  "name": "מים מינרליים",
+  "unit": "1.5 ליטר",
+  "dep": "super",
+  "price": 3.9,
+  "deal": [
+   6,
+   20
+  ]
+ },
+ "s21": {
+  "name": "מיץ תפוזים",
+  "unit": "1 ליטר",
+  "dep": "super",
+  "price": 11.9,
+  "deal": null
+ },
+ "s22": {
+  "name": "סודה",
+  "unit": "1.5 ליטר",
+  "dep": "super",
+  "price": 4.5,
+  "deal": null
+ },
+ "s23": {
+  "name": "חטיף תפוחי אדמה",
+  "unit": "50 גרם",
+  "dep": "super",
+  "price": 4.9,
+  "deal": null
+ },
+ "s24": {
+  "name": "שוקולד חלב",
+  "unit": "100 גרם",
+  "dep": "super",
+  "price": 6.5,
+  "deal": [
+   2,
+   11
+  ]
+ },
+ "s25": {
+  "name": "עוגיות",
+  "unit": "250 גרם",
+  "dep": "super",
+  "price": 9.9,
+  "deal": null
+ },
+ "s26": {
+  "name": "נוזל כלים",
+  "unit": "750 מ״ל",
+  "dep": "super",
+  "price": 9.9,
+  "deal": null
+ },
+ "s27": {
+  "name": "נייר טואלט",
+  "unit": "32 גלילים",
+  "dep": "super",
+  "price": 39.9,
+  "deal": [
+   2,
+   75
+  ]
+ },
+ "s28": {
+  "name": "שמפו",
+  "unit": "700 מ״ל",
+  "dep": "super",
+  "price": 14.9,
+  "deal": null
+ },
+ "p1": {
+  "name": "סמארטפון 6.5 אינץ׳",
+  "unit": "128GB",
+  "dep": "phones",
+  "price": 899,
+  "deal": null
+ },
+ "p2": {
+  "name": "סמארטפון 6.7 אינץ׳",
+  "unit": "256GB",
+  "dep": "phones",
+  "price": 1690,
+  "deal": null
+ },
+ "p3": {
+  "name": "אוזניות אלחוטיות",
+  "unit": "Bluetooth",
+  "dep": "phones",
+  "price": 149,
+  "deal": null
+ },
+ "p4": {
+  "name": "מטען מהיר",
+  "unit": "30W, USB-C",
+  "dep": "phones",
+  "price": 79,
+  "deal": null
+ },
+ "p5": {
+  "name": "כבל USB-C",
+  "unit": "1 מטר",
+  "dep": "phones",
+  "price": 29,
+  "deal": [
+   2,
+   49
+  ]
+ },
+ "p6": {
+  "name": "כיסוי סיליקון",
+  "unit": "למגוון דגמים",
+  "dep": "phones",
+  "price": 39,
+  "deal": null
+ },
+ "p7": {
+  "name": "סוללה ניידת",
+  "unit": "10,000mAh",
+  "dep": "phones",
+  "price": 99,
+  "deal": [
+   2,
+   179
+  ]
+ },
+ "p8": {
+  "name": "מגן מסך",
+  "unit": "זכוכית מחוסמת",
+  "dep": "phones",
+  "price": 35,
+  "deal": null
+ },
+ "t1": {
+  "name": "קוביות בנייה",
+  "unit": "100 חלקים",
+  "dep": "toys",
+  "price": 89,
+  "deal": [
+   2,
+   159
+  ]
+ },
+ "t2": {
+  "name": "דובי רך",
+  "unit": "35 ס״מ",
+  "dep": "toys",
+  "price": 69,
+  "deal": null
+ },
+ "t3": {
+  "name": "מכונית מרוץ",
+  "unit": "גיל 3 ומעלה",
+  "dep": "toys",
+  "price": 45,
+  "deal": null
+ },
+ "t4": {
+  "name": "פאזל",
+  "unit": "60 חלקים",
+  "dep": "toys",
+  "price": 49,
+  "deal": null
+ },
+ "t5": {
+  "name": "כדור משחק",
+  "unit": "מידה 5",
+  "dep": "toys",
+  "price": 39,
+  "deal": null
+ },
+ "t6": {
+  "name": "ערכת ציור",
+  "unit": "24 צבעים",
+  "dep": "toys",
+  "price": 55,
+  "deal": [
+   2,
+   99
+  ]
+ },
+ "t7": {
+  "name": "רכבת עץ",
+  "unit": "4 קרונות",
+  "dep": "toys",
+  "price": 119,
+  "deal": null
+ },
+ "t8": {
+  "name": "משחק קופסה",
+  "unit": "2 עד 6 שחקנים",
+  "dep": "toys",
+  "price": 95,
+  "deal": null
+ }
+}
