@@ -169,7 +169,7 @@ body.staff>:not(#staff,script,dialog){display:none!important}body.staff{padding-
 .wr{display:grid;grid-template-columns:60px minmax(150px,1.3fr) 150px repeat(3,minmax(84px,.6fr)) minmax(110px,.8fr);gap:12px;align-items:end;padding-block:12px;border-bottom:1px solid var(--soft)}
 .wr>:is(svg,img){width:60px;height:50px;object-fit:contain;background:var(--soft);border-radius:8px;align-self:center}
 .wr .nm{align-self:center;font-weight:700}.wr small{display:block;color:var(--mute);font-weight:400;font-size:14px}
-.wr label{margin:0;font-size:14px;font-weight:400;color:var(--mute)}.wr input{width:100%;color:var(--ink)}
+.wr label{margin:0;font-size:14px;font-weight:400;color:var(--mute)}.wr input{width:100%;color:var(--ink)}.wr .mm{grid-column:2/-1}
 .qty{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:4px}.qty button{height:46px;border-radius:10px;background:var(--soft);font-size:22px;font-weight:700}.qty input{text-align:center;padding:4px!important;font-weight:700}
 .tag{display:inline-block;border-radius:6px;padding:2px 8px;font-size:14px;font-weight:700}.tag.low{background:#ffc145;color:#12332e}.tag.no{background:#b3324a;color:#fff}.tag.fine{background:#dcebd0;color:#12332e}
 .job{border:2px solid var(--soft);border-radius:18px;padding:18px;margin-bottom:14px;overflow-wrap:anywhere}
@@ -181,11 +181,34 @@ body.staff>:not(#staff,script,dialog){display:none!important}body.staff{padding-
 .acts .yes{background:#1f6b4a;color:#fff}.acts button:disabled{opacity:.5}
 .grp{font-size:24px;margin:28px 0 12px}#smsg{font-weight:700;color:light-dark(#a3243b,#ffa294);min-height:24px}
 #staff>.in{padding-bottom:60px}.team{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.team a{display:flex;align-items:center;min-height:44px;border-radius:22px;padding-inline:20px;background:#ffffff1f;color:#fff;font-weight:700;text-decoration:none}.team #manage{margin:0}
-@media(max-width:900px){.wr{grid-template-columns:repeat(6,minmax(0,1fr))}.wr>:is(svg,img){grid-column:1}.wr .nm{grid-column:2/-1}.wr :is(.qb,.pf){grid-column:1/-1}.wr :is(.f1,.f2,.f3){grid-column:span 2}.pf small{display:inline;margin-inline-end:8px}.pf br{display:none}.pf .tag{margin-inline-start:8px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.sbar .in{gap:2px}.sbar :is(a,button){padding-inline:10px;font-size:15px}}
+@media(max-width:900px){.wr{grid-template-columns:repeat(6,minmax(0,1fr))}.wr>:is(svg,img){grid-column:1}.wr .nm{grid-column:2/-1}.wr :is(.qb,.pf){grid-column:1/-1}.wr :is(.f1,.f2,.f3){grid-column:span 2}.pf small{display:inline;margin-inline-end:8px}.pf br{display:none}.pf .tag{margin-inline-start:8px}.wr .mm{grid-column:1/-1}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.sbar .in{gap:2px}.sbar :is(a,button){padding-inline:10px;font-size:15px}}
+body.mine>:is(#home,#shelves,#band,.store,.how){display:none!important}body:not(.mine)>#mine{display:none}
+#mine{padding-block:28px 60px}#mine h1{font-size:clamp(30px,4.4vw,46px)}#mine .lead{font-size:17px;margin:8px 0 24px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+.ord{border:2px solid var(--soft);border-radius:18px;padding:20px;margin-bottom:14px;overflow-wrap:anywhere}.ord.now{border-color:#ffc145}
+.ord header{all:unset;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}.ord h3{font-size:24px}.ord .st{font-weight:800;font-size:22px;margin-top:10px}
+.ord small{color:var(--mute);font-size:14px}.ord ul{padding-inline-start:20px;margin:10px 0}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:14px 0 6px;padding:0}.steps li{border-top:8px solid var(--soft);padding-top:6px;font-size:14px;color:var(--mute)}.steps .on{border-color:#1f6b4a;color:var(--ink);font-weight:700}
+.club{background:#dcebd0;color:#12332e;border-radius:18px;padding:20px}.club h2,.club h3{font-size:24px}.club p{margin-top:6px}
+.club input:not([type=checkbox]){display:block;width:100%;min-height:46px;margin-top:4px;border:1px solid #51655f;border-radius:10px;padding:10px 12px;background:#fff;color:#12332e;font-size:16px}
+.club .main-btn{width:100%}.club .lnk{background:none;text-decoration:underline;min-height:44px;color:#12332e}.club .bad{font-weight:700;color:#a3243b;min-height:0}
+#track{margin-top:16px;width:100%}#receipt{border:2px solid var(--soft);border-radius:16px;padding:14px 16px;margin-top:16px;overflow-wrap:anywhere}#receipt ul{list-style:none;padding:0;margin:0 0 10px}#receipt li{display:flex;justify-content:space-between;gap:12px;padding-block:4px}#receipt .tot{font-weight:800;font-size:20px;border-top:1px solid var(--soft);padding-top:10px}.acts .wa{background:#dcebd0;color:#12332e}#done .club{margin-top:24px}#done .club h3{margin:0}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+.thumbs{display:flex;gap:8px;overflow-x:auto;margin-top:-6px;padding-bottom:10px}.thumbs button{flex:none;width:72px;height:60px;padding:0;border-radius:10px;background:var(--soft);border:2px solid transparent;overflow:hidden}.thumbs [aria-pressed=true]{border-color:#1f6b4a}.thumbs img,.thumbs svg{width:100%;height:100%;object-fit:contain;display:block}
+.pnote{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:14px;white-space:pre-line;max-width:62ch}.sku{font-size:14px;color:var(--mute)}
+#lines .inote{grid-column:1/-1;min-height:42px;margin:0;font-size:16px;border-color:var(--soft);background:var(--soft)}
+.est{font-size:14px;color:var(--mute)}.gift{background:#ffc145;color:#12332e;border-radius:12px;padding:10px 14px;margin-top:8px;font-weight:700}
+.prog{margin-top:14px}.prog div{height:10px;border-radius:5px;background:#fff;overflow:hidden;margin-top:4px}.prog i{display:block;height:100%;background:#1f6b4a}
+#acct{margin-top:18px}.oa{display:grid;gap:8px;margin-top:12px}.oa a{min-height:48px;border-radius:24px;border:1px solid #51655f;background:#fff;color:#12332e;font-weight:700;display:flex;align-items:center;justify-content:center;text-decoration:none}.oa a[href*=apple]{background:#000;color:#fff;border-color:#000}.oa+p{margin-top:12px!important}
+#lawbox{margin-top:16px;align-items:flex-start;font-weight:400}#lawbox input{flex:none}.inl{background:none;padding:0;text-decoration:underline;font-weight:700;display:inline}
+#ibody h3{font-size:20px;margin-top:22px}#ibody input,#ibody textarea{max-width:420px}
+.job li .w{width:120px!important}.job li .wl{display:grid;gap:4px;flex:1}.scan{display:flex;gap:8px;margin-bottom:14px}.scan input{flex:1}.scan button{min-height:46px;border-radius:10px;padding-inline:16px;background:var(--soft);font-weight:700}
+.pimgs{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.pimgs div{position:relative;width:96px}.pimgs img{width:96px;height:76px;object-fit:contain;background:var(--soft);border-radius:10px;display:block}.pimgs button{width:100%;min-height:40px;background:none;text-decoration:underline;font-size:14px}
+#cam{width:min(560px,100vw)}#cam video{width:100%;border-radius:14px;background:#000;margin-top:14px}
 [hidden]{display:none!important}
 @media(max-width:1080px){.store{grid-template-columns:160px minmax(0,1fr)}#mini{display:none}}
 @media(max-width:900px){.store{grid-template-columns:minmax(0,1fr);gap:14px}#cats{position:static;display:flex;overflow-x:auto}#cats button{flex:none;background:var(--soft)}footer dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){header .in{flex-wrap:wrap;gap:8px}.brand{font-size:19px;gap:6px}.brand svg{width:32px;height:27px}#lang{padding-inline:10px}#open{padding-inline:12px}.brand{flex:1}#find{order:3;flex:1 0 100%}#open{display:none}body{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px))}#mbar{position:fixed;z-index:6;bottom:0;inset-inline:0;display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:1px solid var(--soft);padding-bottom:env(safe-area-inset-bottom,0px)}#mbar :is(a,button){display:grid;justify-items:center;align-content:center;gap:2px;height:62px;font-size:13px;font-weight:500;text-decoration:none;background:none}#mbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}#mbar .cart{background:#1f6b4a;color:#fff;font-weight:700}.slide{height:470px;padding-block:44px 24px}#dots{bottom:auto;top:6px}.slide.pr .big{flex:0 0 54%;margin-inline-end:-8%}.slide.pr>div:first-child{flex:1}.slide.main{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:8px;padding-bottom:0}.slide.main>div:first-child{flex:none;padding:0}.slide.main .big{flex:1;display:flex;align-items:flex-end;align-self:stretch}.slide.main .go{display:none}.slide .big :is(svg,img){height:220px}.get button{flex:1 1 40%;padding-inline:8px}.get h2{flex:1 0 100%}.get p{margin:0;flex:1 0 100%}.get p b{display:inline}.get #pay{display:none}.rail .item{flex-basis:172px}#deps a{padding-inline:12px}html{scroll-padding-top:136px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.item{padding:10px}.how ol{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){header .in{flex-wrap:wrap;gap:8px}.brand{font-size:19px;gap:6px}.brand svg{width:32px;height:27px}#lang{padding-inline:10px}#open{padding-inline:12px}.brand{flex:1}#find{order:3;flex:1 0 100%}#open{display:none}body{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px))}#mbar{position:fixed;z-index:6;bottom:0;inset-inline:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--card);border-top:1px solid var(--soft);padding-bottom:env(safe-area-inset-bottom,0px)}#mbar :is(a,button){display:grid;justify-items:center;align-content:center;gap:2px;height:62px;font-size:13px;font-weight:500;text-decoration:none;background:none}#mbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}#mbar .cart{background:#1f6b4a;color:#fff;font-weight:700}.slide{height:470px;padding-block:44px 24px}#dots{bottom:auto;top:6px}.slide.pr .big{flex:0 0 54%;margin-inline-end:-8%}.slide.pr>div:first-child{flex:1}.slide.main{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:8px;padding-bottom:0}.slide.main>div:first-child{flex:none;padding:0}.slide.main .big{flex:1;display:flex;align-items:flex-end;align-self:stretch}.slide.main .go{display:none}.slide .big :is(svg,img){height:220px}.get button{flex:1 1 40%;padding-inline:8px}.get h2{flex:1 0 100%}.get p{margin:0;flex:1 0 100%}.get p b{display:inline}.get #pay{display:none}.rail .item{flex-basis:172px}#deps a{padding-inline:12px}html{scroll-padding-top:136px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.item{padding:10px}.how ol{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -214,6 +237,8 @@ body.staff>:not(#staff,script,dialog){display:none!important}body.staff{padding-
 <aside id="mini" aria-label="הסל"><h2>הסל שלי</h2><div id="minilines"></div><p id="minempty">הסל ריק.</p><div class="sum"><span>סך הכול</span><span id="minitotal"></span></div><button id="checkout">להזמנה</button></aside>
 </main>
 
+<section id="mine"><div class="in"><h1>ההזמנות שלי</h1><p class="lead">הסטטוס מתעדכן לבד.</p><div class="cols"><div id="mylist"></div><div id="myclub"></div></div></div></section>
+
 <section class="how"><div class="in">
 <h2>איך מזמינים</h2>
 <ol>
@@ -226,6 +251,7 @@ body.staff>:not(#staff,script,dialog){display:none!important}body.staff{padding-
 <h2 data-site>קסטיל אונליין</h2>
 <dl><div><dt>טלפון</dt><dd id="f-phone"></dd></div><div><dt>כתובת</dt><dd id="f-addr"></dd></div><div><dt>שעות פתיחה</dt><dd id="f-hours"></dd></div><div><dt>משלוחים</dt><dd id="f-ship"></dd></div></dl>
 <div class="links" id="links"></div>
+<p class="est" id="biz" style="color:#a9bfb8"></p>
 <small id="sample">המוצרים, המחירים והמבצעים באתר הם לדוגמה בלבד.</small>
 <div class="team" id="team" hidden><button id="manage">ניהול החנות</button><a href="#warehouse">מחסן ומחירים</a><a href="#courier">דף השליח</a></div>
 </div></footer>
@@ -234,8 +260,8 @@ body.staff>:not(#staff,script,dialog){display:none!important}body.staff{padding-
 <nav class="sbar" aria-label="דפי צוות"><div class="in"><a href="#warehouse">מחסן ומחירים</a><a href="#courier">שליח</a><a href="#home">לחנות</a><button id="slang" lang="ar">عربي</button></div></nav>
 <div class="in"><p id="smsg" role="status"></p>
 <div id="wh"><h1>מחסן ומחירים</h1><div class="seg" id="wseg"><button data-t="s" aria-pressed="true">מלאי ומחירים</button><button data-t="p" aria-pressed="false">הכנת הזמנות</button></div>
-<div id="wstock"><dl class="stats" id="wstats"></dl><div class="filt"><input id="wq" type="search" placeholder="חיפוש מוצר" aria-label="חיפוש מוצר"><select id="wstore" aria-label="חנות"><option value="">כל החנויות</option><option value="super">סופרמרקט</option><option value="phones">טלפונים</option><option value="toys">צעצועים</option></select><label class="check"><input type="checkbox" id="wlow"> רק מה שחסר</label></div><div id="wrows"></div></div>
-<div id="wpick" hidden></div></div>
+<div id="wstock"><dl class="stats" id="wstats"></dl><div class="filt"><input id="wq" type="search" placeholder="חיפוש, או סריקת ברקוד" aria-label="חיפוש מוצר"><button class="x" data-cam="wq">מצלמה</button><select id="wstore" aria-label="חנות"><option value="">כל החנויות</option><option value="super">סופרמרקט</option><option value="phones">טלפונים</option><option value="toys">צעצועים</option></select><label class="check"><input type="checkbox" id="wlow"> רק מה שחסר</label></div><div id="wrows"></div></div>
+<div id="wscan" class="scan" hidden><input id="pscan" placeholder="סורקים ברקוד כדי לסמן מוצר בהזמנות" aria-label="סריקת ברקוד" dir="ltr" autocomplete="off"><button data-cam="pscan">מצלמה</button></div><div id="wpick" hidden></div></div>
 <div id="cr" hidden><h1>משלוחים לשליח</h1><dl class="stats" id="cstats"></dl><div id="clist"></div></div>
 </div></section>
 
@@ -244,7 +270,7 @@ body.staff>:not(#staff,script,dialog){display:none!important}body.staff{padding-
 <div id="empty" style="padding-block:32px"><p>הסל ריק. הוסיפו מוצר כדי להתחיל.</p><button id="again" hidden>הוספת ההזמנה הקודמת לסל</button></div>
 <div id="full">
 <div id="lines"></div>
-<div class="sum"><span>סך הכול</span><span id="total"></span></div><p id="saved"></p><p id="gone" hidden>מוצרים שאזלו לא נכללים בהזמנה.</p>
+<div class="sum"><span>סך הכול</span><span id="total"></span></div><p id="saved"></p><div id="bonus"></div><p class="est" id="estnote" hidden>במוצרים לפי משקל המחיר משוער. המחיר הסופי לפי השקילה.</p><p id="gone" hidden>מוצרים שאזלו לא נכללים בהזמנה.</p>
 <form id="form" novalidate>
 <label for="name">שם מלא</label><input id="name" autocomplete="name" maxlength="80">
 <label for="phone">טלפון</label><input id="phone" type="tel" autocomplete="tel" maxlength="20" dir="ltr" style="text-align:right">
@@ -253,12 +279,18 @@ body.staff>:not(#staff,script,dialog){display:none!important}body.staff{padding-
 <label for="slot">מועד</label><select id="slot"></select>
 <label for="miss">אם מוצר חסר</label><select id="miss"><option value="להתקשר אליי">להתקשר אליי</option><option value="להחליף במוצר דומה">להחליף במוצר דומה</option><option value="לוותר עליו">לוותר עליו</option></select>
 <label for="note">הערות</label><textarea id="note" rows="2" maxlength="500"></textarea>
+<div id="acct" class="club" hidden><h3 id="ac-t">החשבון שלכם במועדון</h3><div id="ac-oa"></div><p id="ac-x">בוחרים סיסמה, והחשבון נפתח יחד עם ההזמנה. ההצטרפות חינם.</p>
+<div id="ac-l" hidden><label for="ac-login">טלפון או מייל</label><input id="ac-login" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="120" dir="ltr"></div>
+<label for="ac-pass">סיסמה, 8 תווים לפחות</label><input id="ac-pass" type="password" autocomplete="new-password" maxlength="200">
+<label class="check" id="ac-mkl"><input type="checkbox" id="ac-mk"> לקבל מבצעים בהודעות. לא חובה, ואפשר לבטל בכל עת.</label>
+<button type="button" class="lnk" id="ac-swap">כבר חברים? כניסה</button></div>
+<label class="check" id="lawbox"><input type="checkbox" id="terms"><span><span>קראתי ואני מאשר/ת את</span> <button type="button" class="inl" data-law="terms">התקנון</button> <span>ואת</span> <button type="button" class="inl" data-law="cancel">תנאי הביטול</button>. <button type="button" class="inl" data-law="privacy">איך שומרים על הפרטים</button></span></label>
 <p id="err" role="alert"></p>
 <button id="send">שליחת ההזמנה</button>
 </form>
 <button id="clear">ריקון הסל</button>
 </div>
-<div id="done" hidden><h3>ההזמנה התקבלה</h3><p>מספר הזמנה</p><p id="no"></p><p>החנות תאשר מלאי, מחיר ומועד. התשלום מול החנות.</p></div>
+<div id="done" hidden><h3>ההזמנה התקבלה</h3><p>מספר הזמנה</p><p id="no"></p><p>החנות תאשר מלאי, מחיר ומועד. התשלום מול החנות.</p><div id="receipt"></div><button class="main-btn" id="track">מעקב אחרי ההזמנה</button><div id="joinbox"></div></div>
 </dialog>
 
 <dialog id="admin" aria-labelledby="at">
@@ -273,7 +305,11 @@ body.staff>:not(#staff,script,dialog){display:none!important}body.staff{padding-
 <div><label for="p-unit">יחידה, למשל 1 ליטר או ק״ג</label><input id="p-unit" maxlength="40"></div><div><label for="p-price">מחיר בשקלים</label><input id="p-price" inputmode="decimal"></div>
 <div><label for="p-dn">מבצע: כמה יחידות</label><input id="p-dn" inputmode="numeric"></div><div><label for="p-dp">מחיר המבצע לכולן</label><input id="p-dp" inputmode="decimal"></div></div>
 <small>למבצע על יחידה אחת כתבו 1. המחיר הרגיל יופיע מחוק, אז כתבו רק מחיר שבאמת מכרתם בו.</small>
-<label for="p-img">תמונה</label><input id="p-img" type="file" accept="image/*">
+<label class="check"><input type="checkbox" id="p-kg"> נמכר לפי משקל (המחיר לקילו)</label>
+<label for="p-sku">מק״ט או ברקוד</label><div class="scan"><input id="p-sku" maxlength="40" dir="ltr" autocomplete="off"><button type="button" data-cam="p-sku">סריקה</button></div>
+<label for="p-note">הערה ללקוח, מופיעה בעמוד המוצר</label><textarea id="p-note" rows="2" maxlength="500"></textarea>
+<label for="p-noteAr">ההערה בערבית</label><textarea id="p-noteAr" rows="2" maxlength="500" lang="ar"></textarea>
+<label for="p-img">תמונות, עד 8. הראשונה היא הראשית</label><input id="p-img" type="file" accept="image/*" multiple><div class="pimgs" id="pimgs"></div>
 <label class="check"><input type="checkbox" id="p-hid"> לא במלאי, להסתיר מהאתר</label>
 <p id="perr" role="alert"></p>
 <button class="main-btn" id="psave">שמירה</button> <button type="button" class="x" id="pback">חזרה לרשימה</button>
@@ -281,7 +317,8 @@ body.staff>:not(#staff,script,dialog){display:none!important}body.staff{padding-
 </dialog>
 <dialog id="prod" aria-label="פרטי מוצר"><div class="top"><span></span><button class="x">סגירה</button></div><div id="pbody"></div></dialog>
 <dialog id="info" aria-labelledby="it"><div class="top"><h2 id="it"></h2><button class="x">סגירה</button></div><div id="ibody"></div></dialog>
-<nav id="mbar" aria-label="ניווט מהיר"><a href="#home" id="mhome"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>בית</a><a href="#super"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>מוצרים</a><a href="#list"><svg viewBox="0 0 24 24"><path d="M12 21C5 15 2 12 2 8a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 4-3 7-10 13z"/></svg>הרשימה שלי</a><button class="cart" id="mcart"><svg viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l3-9H6"/><path d="M9 20h.01M18 20h.01"/></svg><span id="msum"></span></button></nav>
+<dialog id="cam" aria-label="סריקת ברקוד"><div class="top"><h2>סריקת ברקוד</h2><button class="x">סגירה</button></div><video playsinline muted></video><p id="cammsg" role="status"></p></dialog>
+<nav id="mbar" aria-label="ניווט מהיר"><a href="#home" id="mhome"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>בית</a><a href="#super"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>מוצרים</a><a href="#list"><svg viewBox="0 0 24 24"><path d="M12 21C5 15 2 12 2 8a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 4-3 7-10 13z"/></svg>הרשימה</a><a href="#orders"><svg viewBox="0 0 24 24"><path d="M5 2h14v20l-3-2-2 2-2-2-2 2-2-2-3 2zM9 8h6M9 13h6"/></svg>הזמנות</a><button class="cart" id="mcart"><svg viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l3-9H6"/><path d="M9 20h.01M18 20h.01"/></svg><span id="msum"></span></button></nav>
 
 <script>
 {
@@ -387,12 +424,21 @@ const AR={'קסטיל אונליין':'كاستيل أونلاين','כפר מנ
 'משלוחים ואיסוף':'التوصيل والاستلام','ביטולים והחזרות':'الإلغاء والإرجاع','פרטיות':'الخصوصية','נגישות':'سهولة الوصول',
 'משלוחים לכפר מנדא וליישובים ליד, בכל יום ובכל שעה, כולל שבת.':'توصيل إلى كفر مندا والبلدات المجاورة، كل يوم وفي كل ساعة، بما في ذلك السبت.','בהזמנה בוחרים חלון של שלוש שעות. החנות מאשרת את המועד ואת מחיר המשלוח.':'عند الطلب تختارون فترة من ثلاث ساعات. يؤكد المتجر الموعد وسعر التوصيل.','איסוף: כפר מנדא, כניסה ראשית, בניין הקסטיל.':'الاستلام: كفر مندا، المدخل الرئيسي، بناية الكاستيل.',
 'לביטול או לשינוי מתקשרים לחנות ומוסרים את מספר ההזמנה.':'للإلغاء أو التعديل اتصلوا بالمتجر واذكروا رقم الطلب.','ביטולים והחזרות לפי חוק הגנת הצרכן. מזון טרי ומוצרים שמתקלקלים מהר בדרך כלל לא ניתנים להחזרה.':'الإلغاء والإرجاع وفق قانون حماية المستهلك. الأغذية الطازجة والمنتجات سريعة التلف عادةً لا تُرجَع.','קיבלתם מוצר פגום או לא נכון? התקשרו ונטפל בזה.':'استلمتم منتجًا تالفًا أو خاطئًا؟ اتصلوا بنا وسنهتم بالأمر.',
-'בהזמנה נשמרים השם, הטלפון, הכתובת ופרטי ההזמנה, כדי לטפל בה.':'عند الطلب نحفظ الاسم والهاتف والعنوان وتفاصيل الطلب لمعالجته.','רק מנהלי החנות רואים את ההזמנות.':'فقط مديرو المتجر يرون الطلبات.','הסל והרשימה שלכם נשמרים בדפדפן שלכם בלבד. האתר לא מבקש פרטי אשראי.':'سلتكم وقائمتكم محفوظتان في متصفحكم فقط. الموقع لا يطلب بيانات بطاقة الائتمان.',
+'בהזמנה נשמרים השם, הטלפון, הכתובת ופרטי ההזמנה, כדי לטפל בה.':'عند الطلب نحفظ الاسم والهاتف والعنوان وتفاصيل الطلب لمعالجته.','צוות החנות והשליח רואים רק מה שצריך כדי להכין ולמסור את ההזמנה.':'يرى طاقم المتجر والمندوب فقط ما يلزم لتجهيز الطلب وتسليمه.','מי שמצטרף למועדון: נשמרים גם השם, והטלפון או המייל. חברי המועדון יכולים לראות את ההזמנות שלהם. הודעות על מבצעים נשלחות רק למי שביקש, ואפשר לבטל בכל עת. למחיקת החשבון מתקשרים לחנות.':'من ينضم إلى النادي: يُحفظ أيضًا الاسم، والهاتف أو البريد الإلكتروني. يمكن لأعضاء النادي رؤية طلباتهم. رسائل العروض تُرسل فقط لمن طلبها، ويمكن الإلغاء في أي وقت. لحذف الحساب اتصلوا بالمتجر.',
+'קראתי ואני מאשר/ת את':'قرأت وأوافق على','התקנון':'الشروط','ואת':'وعلى','תנאי הביטול':'شروط الإلغاء','איך שומרים על הפרטים':'كيف نحافظ على بياناتكم','כדי להזמין צריך לאשר את התקנון.':'للطلب يجب الموافقة على الشروط.','במוצרים לפי משקל המחיר משוער. המחיר הסופי לפי השקילה.':'في المنتجات بالوزن السعر تقديري. السعر النهائي حسب الوزن الفعلي.','המחיר הסופי לפי השקילה.':'السعر النهائي حسب الوزن الفعلي.','לפי משקל, מחיר לקילו':'بالوزن، السعر للكيلو','לפי משקל':'بالوزن','מק״ט':'رقم الصنف','הערה למוצר, למשל: לא בשל מדי':'ملاحظة للمنتج، مثلًا: غير ناضج كثيرًا','מתנת המועדון':'هدية النادي','הנחת מועדון':'خصم النادي','לתשלום אחרי ההנחה':'للدفع بعد الخصم','מחכה לכם בהזמנה הבאה':'بانتظاركم في الطلب القادم','עוד קנייה אחת':'بقيت عملية شراء واحدة','בקשת הביטול התקבלה':'استُلم طلب الإلغاء','ביטול ההזמנה':'إلغاء الطلب','ללחוץ שוב לביטול':'اضغطوا مرة أخرى للإلغاء','מחיקת החשבון':'حذف الحساب','החשבון, הסל השמור והמתנות יימחקו. הזמנות שכבר נשלחו נשארות אצל החנות.':'سيُحذف الحساب والسلة المحفوظة والهدايا. الطلبات التي أُرسلت تبقى لدى المتجر.','הסיסמה לא נכונה.':'كلمة المرور غير صحيحة.',
+'הלקוח ביקש ביטול':'الزبون طلب الإلغاء','להוסיף מתנה':'أضيفوا هدية','משקל בפועל בקילו':'الوزن الفعلي بالكيلو','הערה פנימית, הלקוח לא רואה':'ملاحظة داخلية، لا يراها الزبون','מצלמה':'الكاميرا','חיפוש, או סריקת ברקוד':'بحث أو مسح باركود','סורקים ברקוד כדי לסמן מוצר בהזמנות':'امسحوا الباركود لتعليم منتج في الطلبات','סריקת ברקוד':'مسح الباركود','הברקוד לא מתאים למוצר שעוד לא סומן.':'الباركود لا يطابق منتجًا لم يُعلَّم بعد.','הדפדפן הזה לא סורק במצלמה. אפשר ב-Chrome באנדרואיד, או עם סורק ברקוד שמחובר למחשב.':'هذا المتصفح لا يمسح بالكاميرا. يمكن عبر Chrome على أندرويد أو بقارئ باركود موصول بالحاسوب.','אין גישה למצלמה. אשרו אותה בדפדפן ונסו שוב.':'لا يوجد وصول إلى الكاميرا. اسمحوا به في المتصفح وحاولوا مجددًا.',
+'תקנון האתר':'شروط الموقع','ביטול עסקה':'إلغاء صفقة','לביטול כאן באתר':'للإلغاء هنا في الموقع','הטלפון שבהזמנה':'الهاتف المسجّل في الطلب','סיבה, לא חובה':'السبب، اختياري','שליחת בקשת ביטול':'إرسال طلب الإلغاء','ההזמנה בוטלה.':'أُلغي الطلب.','בקשת הביטול התקבלה. החנות תחזור אליכם.':'استُلم طلب الإلغاء. سيتواصل المتجر معكم.','לא מצאנו הזמנה עם הפרטים האלה. בדקו אותם, או התקשרו לחנות.':'لم نجد طلبًا بهذه التفاصيل. تحققوا منها أو اتصلوا بالمتجر.',
+'האתר שייך לקסטיל אונליין ומופעל על ידה. פרטי העסק מופיעים בתחתית האתר.':'الموقع تابع لكاستيل أونلاين وتديره. تفاصيل المصلحة تظهر أسفل الموقع.','ההזמנה היא בקשה לקנייה. העסקה נסגרת כשהחנות מאשרת את המלאי, המחיר והמועד.':'الطلب هو طلب شراء. تُبرم الصفقة عندما يؤكد المتجر التوفر والسعر والموعد.','המחירים בשקלים וכוללים מע״מ. מחיר המשלוח נקבע לפני אישור ההזמנה.':'الأسعار بالشيكل وتشمل ضريبة القيمة المضافة. يُحدَّد سعر التوصيل قبل تأكيد الطلب.','פירות, ירקות ומוצרים אחרים לפי משקל: המחיר באתר משוער. המחיר הסופי נקבע לפי השקילה בפועל, ומופיע בהזמנות שלי.':'الفواكه والخضار ومنتجات أخرى بالوزن: السعر في الموقع تقديري. يُحدَّد السعر النهائي حسب الوزن الفعلي ويظهر في طلباتي.','התמונות להמחשה. לפני שאוכלים, קוראים את הרכיבים והאלרגנים על האריזה.':'الصور للتوضيح. قبل الأكل اقرؤوا المكونات ومسببات الحساسية على العبوة.','מוצר שהחוק אוסר למכור לקטינים לא יימסר למי שעוד לא מלאו לו 18.':'المنتج الذي يمنع القانون بيعه للقاصرين لا يُسلَّم لمن لم يبلغ 18 عامًا.','מועדון הלקוחות: ההצטרפות חינם. מתנות ניתנות לפי מספר הקניות שהושלמו, כמו שמופיע בחשבון. ביטול הזמנה מחזיר את המתנה לחשבון.':'نادي الزبائن: الانضمام مجاني. تُمنح الهدايا حسب عدد المشتريات المكتملة كما يظهر في الحساب. إلغاء الطلب يعيد الهدية إلى الحساب.',
+'אפשר לבטל קנייה מהאתר מרגע ההזמנה ועד 14 ימים אחרי קבלת המוצר או מסמך פרטי העסקה, לפי המאוחר.':'يمكن إلغاء الشراء من الموقع منذ لحظة الطلب وحتى 14 يومًا بعد استلام المنتج أو مستند تفاصيل الصفقة، أيهما أبعد.','אם הביטול לא בגלל פגם, החנות יכולה לגבות דמי ביטול של עד 5% ממחיר הקנייה או 100 שקלים, הנמוך מביניהם. בביטול בגלל פגם, אי התאמה או איחור אין דמי ביטול.':'إذا لم يكن الإلغاء بسبب خلل، يحق للمتجر جباية رسوم إلغاء حتى 5% من سعر الشراء أو 100 شيكل، أيهما أقل. عند الإلغاء بسبب خلل أو عدم مطابقة أو تأخير لا توجد رسوم.','הכסף מוחזר בתוך 14 ימים מהודעת הביטול.':'يُعاد المال خلال 14 يومًا من إشعار الإلغاء.','אין זכות ביטול על מזון ומוצרים שמתקלקלים מהר, ועל מוצרים נוספים שהחוק קובע.':'لا يوجد حق إلغاء على الأغذية والمنتجات سريعة التلف، وعلى منتجات أخرى يحددها القانون.','לאנשים עם מוגבלות, לאזרחים ותיקים ולעולים חדשים יש בחוק זכות ביטול ארוכה יותר, בתנאים מסוימים.':'للأشخاص ذوي الإعاقة والمسنين والقادمين الجدد حق إلغاء لمدة أطول في القانون، بشروط معينة.',
+'בהזמנה נשמרים השם, הטלפון, הכתובת ופרטי ההזמנה, כדי להכין, למסור ולתת שירות. אין חובה בחוק למסור אותם, אבל בלעדיהם אי אפשר להזמין.':'عند الطلب نحفظ الاسم والهاتف والعنوان وتفاصيل الطلب للتجهيز والتسليم والخدمة. لا يلزمكم القانون بتقديمها، لكن بدونها لا يمكن الطلب.','כל מי שמזמין נשמר ברשימת הלקוחות של החנות עם ההזמנות שלו. בלי אישור נפרד לא נשלחות אליו פרסומות.':'كل من يطلب يُحفظ في قائمة زبائن المتجر مع طلباته. لا تُرسل إليه إعلانات دون موافقة منفصلة.','מי שמצטרף למועדון: נשמרים גם הסל שלא הושלם והמתנות. בכניסה עם Google או Apple מתקבלים מהם השם והמייל בלבד. אפשר למחוק את החשבון בכל עת בעמוד ההזמנות שלי.':'من ينضم إلى النادي: تُحفظ أيضًا السلة غير المكتملة والهدايا. عند الدخول عبر Google أو Apple نستلم منهما الاسم والبريد الإلكتروني فقط. يمكن حذف الحساب في أي وقت من صفحة طلباتي.','הצוות רואה רק מה שצריך לתפקיד שלו. השליח רואה את המשלוחים בלבד. הפרטים לא נמכרים ולא מועברים לפרסום.':'يرى الطاقم فقط ما يلزم لوظيفته. المندوب يرى التوصيلات فقط. لا تُباع البيانات ولا تُنقل لأغراض الإعلان.','אפשר לבקש לראות, לתקן או למחוק את הפרטים שלכם: מתקשרים לחנות. יש מסמכים שהחוק מחייב את החנות לשמור.':'يمكنكم طلب الاطلاع على بياناتكم أو تصحيحها أو حذفها: اتصلوا بالمتجر. هناك مستندات يلزم القانون المتجر بحفظها.','האתר לא מבקש פרטי אשראי. הרשימה השמורה נמצאת בדפדפן שלכם בלבד.':'الموقع لا يطلب بيانات بطاقة الائتمان. القائمة المحفوظة موجودة في متصفحكم فقط.',
+'אפשר להשתמש באתר במקלדת, בטלפון ובמחשב, בעברית ובערבית. הטקסטים והכפתורים נבדקו לניגודיות.':'يمكن استخدام الموقع بلوحة المفاتيح وبالهاتف وبالحاسوب، بالعبرية والعربية. فُحص تباين النصوص والأزرار.','עדיין לא נעשתה לאתר בדיקה של מורשה נגישות, ויכול להיות שיש חלקים פחות נגישים.':'لم يخضع الموقع بعد لفحص خبير معتمد لسهولة الوصول، وقد تكون هناك أجزاء أقل سهولة.','משהו לא נגיש לכם? התקשרו, ונקבל את ההזמנה בטלפון ונתקן.':'هل يصعب عليكم استخدام شيء ما؟ اتصلوا وسنستقبل الطلب هاتفيًا ونصلح المشكلة.',
+'החשבון שלכם במועדון':'حسابكم في النادي','בוחרים סיסמה, והחשבון נפתח יחד עם ההזמנה. ההצטרפות חינם.':'اختاروا كلمة مرور، ويُفتح الحساب مع الطلب. الانضمام مجاني.','נכנסים עם הטלפון או המייל, וממשיכים בהזמנה. שכחתם סיסמה? התקשרו לחנות.':'ادخلوا بالهاتف أو البريد الإلكتروني وتابعوا الطلب. نسيتم كلمة المرور؟ اتصلوا بالمتجر.','בחרו סיסמה באורך 8 תווים לפחות.':'اختاروا كلمة مرور من 8 أحرف على الأقل.','חסרה סיסמה.':'كلمة المرور ناقصة.','הטלפון כבר רשום במועדון. הקלידו את הסיסמה שלכם.':'الهاتف مسجّل في النادي. أدخلوا كلمة المرور.','כדי להזמין צריך חשבון במועדון הלקוחות.':'للطلب يلزم حساب في نادي الزبائن.','המשך עם Google':'المتابعة مع Google','המשך עם Apple':'المتابعة مع Apple','הכניסה לא הצליחה. נסו שוב, או פתחו חשבון ידני.':'لم ينجح الدخول. حاولوا مجددًا أو افتحوا حسابًا يدويًا.','טלפון החנות':'هاتف المتجر','שליחת אישור בוואטסאפ':'إرسال تأكيد عبر واتساب','הודעה: מוכנה לאיסוף':'رسالة: جاهز للاستلام','טלפון או מייל':'هاتف أو بريد إلكتروني','ההזמנות שלי':'طلباتي','הזמנות':'الطلبات','הרשימה':'القائمة','הסטטוס מתעדכן לבד.':'تتحدّث الحالة تلقائيًا.','מעקב אחרי ההזמנה':'تتبّع الطلب','ההזמנה בהכנה':'الطلب قيد التجهيز','מוכנה, מחכה לשליח':'جاهز، بانتظار المندوب','מוכנה לאיסוף':'جاهز للاستلام','בדרך אליכם':'في الطريق إليكم','נמסרה':'سُلّم','נאספה':'استُلم','ההזמנה בוטלה':'أُلغي الطلب','התקבלה':'استُقبل','בהכנה':'قيد التجهيز','מוכנה':'جاهز','להזמין שוב':'اطلبوا مجددًا','לא הצלחנו לטעון את ההזמנות. ננסה שוב בעוד רגע.':'تعذّر تحميل الطلبات. سنحاول مجددًا بعد قليل.','הזמנות קודמות':'طلبات سابقة','עוד אין כאן הזמנות.':'لا توجد طلبات هنا بعد.',
+'חברים במועדון הלקוחות':'أعضاء في نادي الزبائن','ההזמנה נשמרה בחשבון שלכם.':'حُفظ الطلب في حسابكم.','לקבל מבצעים בהודעות':'تلقّي العروض بالرسائل','יציאה מהחשבון':'تسجيل الخروج','מצטרפים למועדון הלקוחות':'انضموا إلى نادي الزبائن','כניסה למועדון':'الدخول إلى النادي','בוחרים סיסמה, ורואים סטטוס והזמנות קודמות מכל מכשיר.':'اختاروا كلمة مرور وشاهدوا حالة الطلب والطلبات السابقة من أي جهاز.','עם הטלפון או המייל, והסיסמה שבחרתם.':'بالهاتف أو البريد الإلكتروني وكلمة المرور التي اخترتموها.','סיסמה, 8 תווים לפחות':'كلمة مرور، 8 أحرف على الأقل','סיסמה':'كلمة المرور','לקבל מבצעים בהודעות. לא חובה, ואפשר לבטל בכל עת.':'تلقّي العروض بالرسائل. اختياري ويمكن الإلغاء في أي وقت.','הצטרפות':'انضمام','כניסה':'دخول','כבר חברים? כניסה':'أعضاء بالفعل؟ دخول','עוד לא חברים? הצטרפות':'لستم أعضاء بعد؟ انضموا','שכחתם סיסמה? התקשרו לחנות.':'نسيتم كلمة المرور؟ اتصلوا بالمتجر.','אין תשובה מהשרת. נסו שוב.':'لا يوجد رد من الخادم. حاولوا مجددًا.','נשמר.':'تم الحفظ.','הפרטים או הסיסמה לא נכונים.':'التفاصيل أو كلمة المرور غير صحيحة.','הפרטים כבר רשומים במועדון. נסו להיכנס, או התקשרו לחנות.':'التفاصيل مسجّلة في النادي. جرّبوا الدخول أو اتصلوا بالمتجر.','הסיסמה צריכה להיות באורך 8 תווים לפחות.':'يجب أن تكون كلمة المرور 8 أحرف على الأقل.','כתבו שם, וטלפון או מייל תקינים.':'اكتبوا الاسم وهاتفًا أو بريدًا إلكترونيًا صحيحًا.','הסל והרשימה שלכם נשמרים בדפדפן שלכם בלבד. האתר לא מבקש פרטי אשראי.':'سلتكم وقائمتكم محفوظتان في متصفحكم فقط. الموقع لا يطلب بيانات بطاقة الائتمان.',
 'אפשר להשתמש באתר במקלדת, בטלפון ובמחשב, בעברית ובערבית.':'يمكن استخدام الموقع بلوحة المفاتيح وبالهاتف وبالحاسوب، بالعبرية والعربية.','משהו לא נגיש לכם? התקשרו, ונקבל את ההזמנה בטלפון.':'هل يصعب عليكم استخدام شيء ما؟ اتصلوا وسنستقبل الطلب هاتفيًا.',
 'קוביות בנייה':'مكعبات تركيب','דובי רך':'دبدوب ناعم','מכונית מרוץ':'سيارة سباق','פאזל':'بازل','כדור משחק':'كرة لعب','ערכת ציור':'طقم رسم','רכבת עץ':'قطار خشبي','משחק קופסה':'لعبة طاولة','גיל 3 ומעלה':'من عمر 3 سنوات','מידה 5':'مقاس 5','2 עד 6 שחקנים':'من 2 إلى 6 لاعبين','ק״ג':'كغم'};
 Object.setPrototypeOf(AR,null);
 const UN={__proto__:null,'גרם':'غرام','ק״ג':'كغم','ליטר':'لتر','מ״ל':'مل','יחידות':'وحدات','גלילים':'لفة','חלקים':'قطعة','ס״מ':'سم','צבעים':'لونًا','קרונות':'عربات','מטר':'متر','מוצרים':'منتجات'};
-const PAT=[[/^הזמנה (.+)$/,m=>`طلب ${m[1]}`],[/^(\d+) ×$/,m=>m[0]],[/^([\d.,]+) (\S+)$/,m=>UN[m[2]]&&`${m[1]} ${UN[m[2]]}`],[/^(\d+) יחידות, (.+)$/,m=>`${m[1]} وحدات، ${tr(m[2])}`],[/^(\d+) ב-(.+)$/,m=>`${m[1]} بـ ${m[2]}`],[/^מבצע ב-(.+)$/,m=>`عرض بـ ${m[1]}`],[/^(.+) ל-100 (\S+)$/,m=>`${m[1]} لكل 100 ${UN[m[2]]}`],[/^חסכתם (.+)$/,m=>`وفّرتم ${m[1]}`],[/^הוספת (.+) לסל$/,m=>`إضافة ${tr(m[1])} إلى السلة`],[/^הוספת (.+)$/,m=>`إضافة ${tr(m[1])}`],[/^הפחתת (.+)$/,m=>`إنقاص ${tr(m[1])}`],[/^שמירת (.+) ברשימה$/,m=>`حفظ ${tr(m[1])} في القائمة`],[/^באנר (\d)$/,m=>`لافتة ${m[1]}`]];
+const PAT=[[/^עוד (\d+) קניות$/,m=>`بقي ${m[1]} مشتريات`],[/^הנחה של (.+)$/,m=>`خصم ${m[1]}`],[/^נספרות קניות מ-(.+)$/,m=>`تُحتسب المشتريات من ${m[1]}`],[/^תמונה (\d)$/,m=>`صورة ${m[1]}`],[/^הערה למוצר (.+)$/,m=>`ملاحظة على ${tr(m[1])}`],[/^משקל בפועל (.+)$/,m=>`الوزن الفعلي ${tr(m[1])}`],[/^סומן: (.+), הזמנה (.+)$/,m=>`عُلِّم: ${tr(m[1])}، طلب ${m[2]}`],[/^מספר עוסק: (.+)$/,m=>`رقم المصلحة: ${m[1]}`],[/^הזמנה (.+)$/,m=>`طلب ${m[1]}`],[/^(\d+) ×$/,m=>m[0]],[/^([\d.,]+) (\S+)$/,m=>UN[m[2]]&&`${m[1]} ${UN[m[2]]}`],[/^(\d+) יחידות, (.+)$/,m=>`${m[1]} وحدات، ${tr(m[2])}`],[/^(\d+) ב-(.+)$/,m=>`${m[1]} بـ ${m[2]}`],[/^מבצע ב-(.+)$/,m=>`عرض بـ ${m[1]}`],[/^(.+) ל-100 (\S+)$/,m=>`${m[1]} لكل 100 ${UN[m[2]]}`],[/^חסכתם (.+)$/,m=>`وفّرتم ${m[1]}`],[/^הוספת (.+) לסל$/,m=>`إضافة ${tr(m[1])} إلى السلة`],[/^הוספת (.+)$/,m=>`إضافة ${tr(m[1])}`],[/^הפחתת (.+)$/,m=>`إنقاص ${tr(m[1])}`],[/^שמירת (.+) ברשימה$/,m=>`حفظ ${tr(m[1])} في القائمة`],[/^באנר (\d)$/,m=>`لافتة ${m[1]}`]];
 function tr(s){if(AR[s])return AR[s];for(const[a,f]of PAT){const m=s.match(a),v=m&&f(m);if(v)return v}return s}
 const was=new WeakMap();
 function words(n){ // מתרגם טקסט אחד או מחזיר אותו לעברית
@@ -412,10 +458,13 @@ const num=(v,d=0)=>{const n=parseFloat(String(v??'').replace(',','.'));return is
 function merge(){all=new Map([...base].map(([i,x])=>[i,{...x,hidden:hideAll}]));
  for(const[id,p]of Object.entries(saved)){const d=DEPS.find(d=>d.id===p.dep),price=num(p.price);if(!d||!p.name||price<=0)continue;const b=base.get(id),dn=Math.floor(num(p.dn)),dp=num(p.dp);
   if(p.ar)AR[p.name]=String(p.ar);
-  all.set(id,{id,name:String(p.name),unit:String(p.unit||''),price,dep:d,cat:String(p.cat||''),svg:b?.svg||art.bag(d.c,'#fff'),img:/^[\w.-]+$/.test(p.img||'')?p.img:'',deal:dn>0&&dp>0?[dn,dp]:undefined,hidden:!!p.hidden})}}
+  all.set(id,{id,name:String(p.name),unit:String(p.unit||''),price,dep:d,cat:String(p.cat||''),svg:b?.svg||art.bag(d.c,'#fff'),img:/^[\w.-]+$/.test(p.img||'')?p.img:'',more:(Array.isArray(p.more)?p.more:[]).filter(x=>/^[\w.-]+$/.test(x)),kg:!!p.kg,sku:String(p.sku||''),note:String(p.note||''),noteAr:String(p.noteAr||''),deal:dn>0&&dp>0?[dn,dp]:undefined,hidden:!!p.hidden})}}
+/* כמות: יחידות, או קילו בקפיצות של חצי */
+const gap=id=>all.get(id)?.kg?.5:1;
+const qn=x=>x.kg?`<b>${esc(x.n)}</b> <span>ק״ג</span>`:`<b>${esc(x.n)}</b> ×`;
 const cost=(x,n)=>x.deal?Math.floor(n/x.deal[0])*x.deal[1]+n%x.deal[0]*x.price:x.price*n;
 const dealText=x=>x.deal[0]>1?`${x.deal[0]} ב-${nis(x.deal[1])}`:`מבצע ב-${nis(x.deal[1])}`;
-const per=x=>{const m=x.unit.match(/^([\d.]+) (גרם|מ״ל|ק״ג|ליטר)$/);if(!m)return'';const big=/ק|ליטר/.test(m[2]),q=m[1]*(big?1000:1);return q===100?'':`${nis(Math.round(x.price/q*1e4)/100)} ל-100 ${/ק|גרם/.test(m[2])?'גרם':'מ״ל'}`};
+const per=x=>{if(x.kg)return'';const m=x.unit.match(/^([\d.]+) (גרם|מ״ל|ק״ג|ליטר)$/);if(!m)return'';const big=/ק|ליטר/.test(m[2]),q=m[1]*(big?1000:1);return q===100?'':`${nis(Math.round(x.price/q*1e4)/100)} ל-100 ${/ק|גרם/.test(m[2])?'גרם':'מ״ל'}`};
 let fav=[];try{fav=JSON.parse(localStorage.getItem('fav'))||[]}catch{}
 let view='home',cat='';
 const FIELDS=['name','phone','way','addr','note','slot','miss'],STATUS=['חדשה','בטיפול','מוכנה','בדרך','הושלמה','בוטלה'],SLOT={},STAFF=['warehouse','courier'];
@@ -449,17 +498,17 @@ let nextCat='';
 $('tiles').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;nextCat=b.dataset.k;location.hash='#'+b.dataset.v});
 
 const heart='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 15 2 12 2 8a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 4-3 7-10 13z"/></svg>';
-const VIEWS={home:'מבצעים',deals:'מבצעים',super:'',phones:'',toys:'',list:'הרשימה שלי'};
-$('deps').firstElementChild.innerHTML=[['deals','מבצעים',pic('<path d="M14 16h46l44 36-36 34-54-40z" fill="#b3324a"/><circle cx="32" cy="32" r="6" fill="#fff"/><path d="M56 66l12-28" stroke="#fff" stroke-width="5"/>')],...DEPS.map((d,i)=>[d.id,d.name,pic(d.items[[0,0,1][i]][4])]),['list','הרשימה שלי',pic('<path d="M60 82C34 62 22 50 22 34a19 19 0 0 1 38-6 19 19 0 0 1 38 6c0 16-12 28-38 48z" fill="#c22a52"/>')]].map(x=>`<a href="#${x[0]}">${x[2]}${x[1]}</a>`).join('');
-const card=x=>`<article class="item" data-id="${x.id}" style="--c:${x.dep.c}"><div class="pic">${pix(x)}<button class="fav" data-f="${x.id}" aria-pressed="${fav.includes(x.id)}" aria-label="שמירת ${esc(x.name)} ברשימה">${heart}</button></div><h3><button data-o="${x.id}">${esc(x.name)}</button></h3><small>${esc(x.unit)}</small>${x.deal?`<span class="deal">${dealText(x)}</span>`:''}<div class="buy"><b>${nis(off(x)?x.deal[1]:x.price)}${off(x)?` <s>${nis(x.price)}</s>`:''}</b><span data-ctl="${x.id}"></span></div><small>${per(x)}</small></article>`;
+const VIEWS={home:'מבצעים',deals:'מבצעים',super:'',phones:'',toys:'',list:'הרשימה שלי',orders:'ההזמנות שלי'};
+$('deps').firstElementChild.innerHTML=[['deals','מבצעים',pic('<path d="M14 16h46l44 36-36 34-54-40z" fill="#b3324a"/><circle cx="32" cy="32" r="6" fill="#fff"/><path d="M56 66l12-28" stroke="#fff" stroke-width="5"/>')],...DEPS.map((d,i)=>[d.id,d.name,pic(d.items[[0,0,1][i]][4])]),['list','הרשימה שלי',pic('<path d="M60 82C34 62 22 50 22 34a19 19 0 0 1 38-6 19 19 0 0 1 38 6c0 16-12 28-38 48z" fill="#c22a52"/>')],['orders','ההזמנות שלי',pic('<path d="M32 8h56v78l-11-8-9 8-9-8-9 8-9-8-9 8z" fill="#1b6282"/><path d="M44 30h32M44 46h32" stroke="#fff" stroke-width="6"/>')]].map(x=>`<a href="#${x[0]}">${x[2]}${x[1]}</a>`).join('');
+const card=x=>`<article class="item" data-id="${x.id}" style="--c:${x.dep.c}"><div class="pic">${pix(x)}<button class="fav" data-f="${x.id}" aria-pressed="${fav.includes(x.id)}" aria-label="שמירת ${esc(x.name)} ברשימה">${heart}</button></div><h3><button data-o="${x.id}">${esc(x.name)}</button></h3><small>${x.kg?'לפי משקל, מחיר לקילו':esc(x.unit)}</small>${x.deal?`<span class="deal">${dealText(x)}</span>`:''}<div class="buy"><b>${nis(off(x)?x.deal[1]:x.price)}${off(x)?` <s>${nis(x.price)}</s>`:''}</b><span data-ctl="${x.id}"></span></div><small>${per(x)}</small></article>`;
 /* המדפים בעמוד הבית: כותרת, קישור, אילו מוצרים */
 const SHELVES=[['מבצעי השבוע','deals',x=>x.deal],['פירות וירקות','super',x=>x.cat==='פירות וירקות'],['חלב וביצים','super',x=>x.cat==='חלב וביצים'],['מזווה','super',x=>x.cat==='מזווה'],['טלפונים ואביזרים','phones',x=>x.dep.id==='phones'],['צעצועים ומשחקים','toys',x=>x.dep.id==='toys']];
 const arrow=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 function shelves(){$('shelves').innerHTML=SHELVES.filter(z=>shown().some(z[2])).map(([t,h,f])=>`<section class="shelf"><div class="head"><h2>${t}</h2><a href="#${h}">לכל המוצרים</a><button data-go="1" aria-label="הקודמים">${arrow('M9 4l8 8-8 8')}</button><button data-go="-1" aria-label="הבאים">${arrow('M15 4l-8 8 8 8')}</button></div><div class="rail">${shown().filter(f).map(card).join('')}</div></section>`).join('')}
 $('shelves').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){const q=b.closest('.shelf').querySelector('.rail');q.scrollBy({left:b.dataset.go*q.clientWidth*.8,behavior:'smooth'})}});
 function shop(){
- const w=$('q').value.trim(),d=DEPS.find(x=>x.id===view),home=view==='home'&&!w;
- let it=shown().filter(x=>w?[x.name,x.cat,x.dep.name].flatMap(y=>[y,tr(y)]).join(' ').includes(w):d?x.dep===d:view==='list'?fav.includes(x.id):x.deal);
+ const w=$('q').value.trim(),d=DEPS.find(x=>x.id===view),home=view==='home'&&!w;document.body.classList.toggle('mine',view==='orders'&&!w);if(view==='orders'&&!w)mine();
+ let it=shown().filter(x=>w?x.sku&&x.sku===w||[x.name,x.cat,x.dep.name].flatMap(y=>[y,tr(y)]).join(' ').includes(w):d?x.dep===d:view==='list'?fav.includes(x.id):x.deal);
  const cats=[...new Set(it.map(x=>x.cat))];if(!cats.includes(cat))cat='';
  if(cat)it=it.filter(x=>x.cat===cat);
  const o=$('sort').value;if(o)it.sort(o==='name'?(a,b)=>(lang==='ar'?tr(a.name).localeCompare(tr(b.name),'ar'):a.name.localeCompare(b.name,'he')):(a,b)=>(a.price-b.price)*(o==='up'?1:-1));
@@ -483,8 +532,8 @@ function slots(){const old=$('slot').value,now=new Date(),out=[],two=n=>String(n
  $('slot').replaceChildren(...out.map(([v,t])=>new Option(t,v)));if(out.some(o=>o[0]===old))$('slot').value=old;$('soon').textContent=out[0][1]}
 document.querySelectorAll('[data-way]').forEach(b=>b.addEventListener('click',()=>{$('way').value=b.dataset.way;way()}));
 
-const step=(id,n)=>`<span class="step"><button data-d="1" data-p="${id}" aria-label="הוספת ${esc(all.get(id).name)}">+</button><span>${n}</span><button data-d="-1" data-p="${id}" aria-label="הפחתת ${esc(all.get(id).name)}">−</button></span>`;
-const rows=()=>Object.entries(cart).filter(([i])=>all.has(i)&&!all.get(i).hidden&&!outs.has(i)).map(([id,n])=>({...all.get(id),n}));
+const step=(id,n)=>`<span class="step"><button data-d="1" data-p="${id}" aria-label="הוספת ${esc(all.get(id).name)}">+</button><span>${n}</span>${all.get(id).kg?'<small>ק״ג</small>':''}<button data-d="-1" data-p="${id}" aria-label="הפחתת ${esc(all.get(id).name)}">−</button></span>`;
+const rows=()=>Object.entries(cart).filter(([i])=>all.has(i)&&!all.get(i).hidden&&!outs.has(i)).map(([id,n])=>{const x=all.get(id);return{...x,n:x.kg?Math.max(.5,n):Math.max(1,Math.round(n))}});
 const total=()=>rows().reduce((s,r)=>s+cost(r,r.n),0);
 const way=()=>{document.querySelectorAll('[data-way]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.way===$('way').value));$('addrbox').hidden=$('way').value!=='משלוח'};
 const state=()=>({cart,f:FIELDS.map(i=>$(i).value)});
@@ -492,13 +541,32 @@ function draw(){
  const k=document.activeElement?.dataset,p=k?.p,dd=k?.d,root=document.activeElement?.closest('#lines,#minilines,#shops,#pbody,.rail');
  document.querySelectorAll('[data-ctl]').forEach(e=>{const id=e.dataset.ctl;e.innerHTML=outs.has(id)?'<span class="outl">אזל מהמלאי</span>':cart[id]?step(id,cart[id]):`<button class="add" data-d="1" data-p="${id}" aria-label="הוספת ${esc(all.get(id).name)} לסל">הוספה</button>`});
  const r=rows();
- $('count').textContent=r.reduce((s,x)=>s+x.n,0);
- $('lines').innerHTML=$('minilines').innerHTML=r.map(x=>`<div class="line"><span>${esc(x.name)}</span>${step(x.id,x.n)}<b>${nis(cost(x,x.n))}</b></div>`).join('');
+ $('count').textContent=r.reduce((s,x)=>s+(x.kg?1:x.n),0);
+ const ln=(x,nt)=>`<div class="line"><span>${esc(x.name)}</span>${step(x.id,x.n)}<b>${nis(cost(x,x.n))}</b>${nt?`<input class="inote" data-in="${esc(x.id)}" maxlength="120" value="${esc(inotes[x.id])}" placeholder="הערה למוצר, למשל: לא בשל מדי" aria-label="הערה למוצר ${esc(x.name)}">`:''}</div>`;
+ $('lines').innerHTML=r.map(x=>ln(x,1)).join('');$('minilines').innerHTML=r.map(x=>ln(x)).join('');$('estnote').hidden=!r.some(x=>x.kg);acct();bonus();saveCart();
  $('total').textContent=$('minitotal').textContent=$('paysum').textContent=$('msum').textContent=nis(total());$('gone').hidden=!Object.keys(cart).some(i=>outs.has(i));const sv=r.reduce((s,x)=>s+x.price*x.n,0)-total();$('saved').textContent=sv>.004?'חסכתם '+nis(sv):'';$('minempty').hidden=r.length>0;$('checkout').disabled=!r.length;$('checkout').style.opacity=r.length?1:.5;let la;try{la=localStorage.getItem('last')}catch{}$('again').hidden=!la;$('empty').hidden=r.length>0;$('full').hidden=!r.length;if(r.length)$('done').hidden=true;else if(!$('done').hidden)$('empty').hidden=true;
  if(p&&root)(root.querySelector(`[data-p="${p}"][data-d="${dd}"]`)||root.querySelector(`[data-p="${p}"]`)||(root.id==='lines'?$('close'):null))?.focus({preventScroll:true});
  try{localStorage.setItem('cart',JSON.stringify(cart))}catch{}}
-function load(c){cart={};for(const[i,n]of Object.entries(c||{}))if(/^[\w-]+$/.test(i)&&n>0)cart[i]=Math.min(99,n|0)}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const i=b.dataset.p,n=Math.min(99,(cart[i]||0)+ +b.dataset.d);if(n>0)cart[i]=n;else delete cart[i];draw()});
+/* חשבון חובה בהזמנה: נפתח יחד עם ההזמנה. בעל החנות יכול לבטל בעמוד הניהול */
+let must=true,acMode='join',signin={};
+/* Google ו-Apple: מופיעים רק אחרי שבעל החנות חיבר אותם */
+const oaBtns=back=>{const a=['google','apple'].filter(p=>signin[p]);return a.length?`<div class="oa">${a.map(p=>`<a data-oa href="/auth/${p}/start?back=${back}">המשך עם ${p==='google'?'Google':'Apple'}</a>`).join('')}</div>`:''};
+document.addEventListener('click',e=>{if(e.target.closest('[data-oa]'))try{sessionStorage.setItem('draft',JSON.stringify(FIELDS.map(i=>$(i).value)))}catch{}});
+function afterLogin(){const h=location.hash;if(!['#cart','#login-failed'].includes(h))return;history.replaceState(null,'','#home');try{const d=JSON.parse(sessionStorage.getItem('draft'));sessionStorage.removeItem('draft');d?.forEach((v,i)=>{const e=$(FIELDS[i]);if(v&&(e.tagName!=='SELECT'||[...e.options].some(o=>o.value===v)))e.value=v})}catch{}way();if(h==='#cart'||rows().length)openCart();if(h==='#login-failed')fail('הכניסה לא הצליחה. נסו שוב, או פתחו חשבון ידני.')}
+const needAcct=()=>!!club&&!member&&!boss&&must;
+function acct(){$('ac-oa').innerHTML=oaBtns('cart');$('acct').hidden=!needAcct();const j=acMode==='join';$('ac-l').hidden=j;$('ac-mkl').hidden=!j;$('ac-x').textContent=j?'בוחרים סיסמה, והחשבון נפתח יחד עם ההזמנה. ההצטרפות חינם.':'נכנסים עם הטלפון או המייל, וממשיכים בהזמנה. שכחתם סיסמה? התקשרו לחנות.';document.querySelector('label[for=ac-pass]').textContent=j?'סיסמה, 8 תווים לפחות':'סיסמה';$('ac-pass').autocomplete=j?'new-password':'current-password';$('ac-swap').textContent=j?'כבר חברים? כניסה':'עוד לא חברים? הצטרפות'}
+$('ac-swap').addEventListener('click',()=>{acMode=acMode==='join'?'login':'join';if(acMode==='login'&&!$('ac-login').value)$('ac-login').value=$('phone').value;acct()});
+async function signUp(v){const pass=$('ac-pass').value,orders=ids();try{member=acMode==='join'?await club.join({login:v.phone,name:v.name,pass,marketing:$('ac-mk').checked,orders}):await club.login({login:$('ac-login').value,pass,orders})}
+ catch(x){if(acMode==='join'&&/כבר רשומים/.test(x?.message||'')){acMode='login';$('ac-login').value=v.phone;$('ac-pass').value='';acct();throw{code:'refused',message:'הטלפון כבר רשום במועדון. הקלידו את הסיסמה שלכם.'}}throw x?.message?{code:'refused',message:x.message}:x}
+ $('ac-pass').value='';acct()}
+const inotes={};$('lines').addEventListener('input',e=>{const i=e.target.dataset.in;if(i)inotes[i]=e.target.value});
+/* הסל של חבר מועדון נשמר בחשבון שלו */
+let cartT=0,cartWas='';function saveCart(){if(!club||!member)return;const k=JSON.stringify(cart);if(k===cartWas)return;clearTimeout(cartT);cartT=setTimeout(()=>{cartWas=k;club.cart(cart).catch(()=>{cartWas=''})},1200)}
+/* המתנות שמחכות לחבר */
+const won=()=>(member?.rewards||[]).filter(w=>w.ready>0),off2=()=>won().reduce((t,w)=>t+(w.kind==='ils'?w.value:0),0),gname=w=>w.kind==='ils'?`הנחה של ${nis(w.value)}`:lang==='ar'&&w.ar?w.ar:w.text;
+function bonus(){const a=rows().length?won():[];$('bonus').innerHTML=a.map(w=>`<p class="gift"><span>מתנת המועדון</span>: <span>${esc(gname(w))}</span></p>`).join('')+(a.some(w=>w.kind==='ils')?`<p class="est"><span>לתשלום אחרי ההנחה</span>: <b>${nis(Math.max(0,total()-off2()))}</b></p>`:'')}
+function load(c){cart={};for(const[i,n]of Object.entries(c||{}))if(/^[\w-]+$/.test(i)&&n>0)cart[i]=Math.min(99,Math.round(n*4)/4)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const i=b.dataset.p,n=Math.min(all.get(i)?.kg?50:99,(cart[i]||0)+b.dataset.d*gap(i));if(n>0)cart[i]=n;else delete cart[i];draw()});
 $('q').addEventListener('input',()=>{cat='';shop();scrollTo({top:0,behavior:'instant'})});
 for(const b of[document.querySelector('header .brand'),$('mhome')])b.addEventListener('click',()=>{$('q').value='';view='home';shop()});
 $('deps').addEventListener('click',e=>{if(e.target.hash===location.hash)route()});
@@ -512,18 +580,72 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b
 /* ===== עמוד מוצר ===== */
 function product(id){const x=all.get(id);if(!x)return;const more=shown().filter(y=>y.cat===x.cat&&y.dep===x.dep&&y!==x).slice(0,6);
  $('pbody').style.setProperty('--c',x.dep.c);
- $('pbody').innerHTML=`<div class="pic" style="cursor:auto">${pix(x)}</div><h2>${esc(x.name)}</h2><p>${esc(x.unit)}</p><p>${per(x)}</p>${x.deal?`<span class="deal">${dealText(x)}</span>`:''}<div class="buy"><b>${nis(off(x)?x.deal[1]:x.price)}${off(x)?` <s>${nis(x.price)}</s>`:''}</b><span data-ctl="${esc(x.id)}"></span></div>${more.length?`<h3 class="more">עוד מאותה קטגוריה</h3><div class="rail">${more.map(card).join('')}</div>`:''}`;
+ const im=x.img?[x.img,...(x.more||[])]:[];
+ $('pbody').innerHTML=`<div class="pic" style="cursor:auto">${pix(x)}</div>${im.length>1?`<div class="thumbs">${im.map((g,i)=>`<button data-im="${g}" aria-pressed="${!i}" aria-label="תמונה ${i+1}"><img src="/_blob/${g}" alt=""></button>`).join('')}</div>`:''}<h2>${esc(x.name)}</h2><p>${x.kg?'לפי משקל, מחיר לקילו':esc(x.unit)}</p><p>${x.kg?'':per(x)}</p>${x.sku?`<p class="sku"><span>מק״ט</span> <bdi dir="ltr">${esc(x.sku)}</bdi></p>`:''}${x.note||x.noteAr?`<p class="pnote">${esc(lang==='ar'&&x.noteAr?x.noteAr:x.note)}</p>`:''}${x.deal?`<span class="deal">${dealText(x)}</span>`:''}<div class="buy"><b>${nis(off(x)?x.deal[1]:x.price)}${off(x)?` <s>${nis(x.price)}</s>`:''}</b><span data-ctl="${esc(x.id)}"></span></div>${more.length?`<h3 class="more">עוד מאותה קטגוריה</h3><div class="rail">${more.map(card).join('')}</div>`:''}`;
  draw();if(!$('prod').open)$('prod').showModal();$('prod').scrollTop=0}
+$('pbody').addEventListener('click',e=>{const b=e.target.closest('[data-im]');if(!b)return;$('pbody').querySelector('.pic img').src='/_blob/'+b.dataset.im;b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
 document.addEventListener('click',e=>{if(e.target.closest('.fav,[data-p]'))return;const b=e.target.closest('[data-o]')||e.target.closest('.item .pic')?.parentElement.querySelector('[data-o]');if(b)product(b.dataset.o)});
 document.querySelectorAll('dialog .top .x').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
 for(const i of['prod','info'])$(i).addEventListener('click',e=>{if(e.target===$(i)&&e.clientX>$(i).getBoundingClientRect().right)$(i).close()});
 /* ===== עמודי מידע ===== */
-const INFO=[['משלוחים ואיסוף','משלוחים לכפר מנדא וליישובים ליד, בכל יום ובכל שעה, כולל שבת.','בהזמנה בוחרים חלון של שלוש שעות. החנות מאשרת את המועד ואת מחיר המשלוח.','איסוף: כפר מנדא, כניסה ראשית, בניין הקסטיל.'],
-['ביטולים והחזרות','לביטול או לשינוי מתקשרים לחנות ומוסרים את מספר ההזמנה.','ביטולים והחזרות לפי חוק הגנת הצרכן. מזון טרי ומוצרים שמתקלקלים מהר בדרך כלל לא ניתנים להחזרה.','קיבלתם מוצר פגום או לא נכון? התקשרו ונטפל בזה.'],
-['פרטיות','בהזמנה נשמרים השם, הטלפון, הכתובת ופרטי ההזמנה, כדי לטפל בה.','רק מנהלי החנות רואים את ההזמנות.','הסל והרשימה שלכם נשמרים בדפדפן שלכם בלבד. האתר לא מבקש פרטי אשראי.'],
-['נגישות','אפשר להשתמש באתר במקלדת, בטלפון ובמחשב, בעברית ובערבית.','משהו לא נגיש לכם? התקשרו, ונקבל את ההזמנה בטלפון.']];
-$('links').innerHTML=INFO.map((x,i)=>`<button data-i="${i}">${x[0]}</button>`).join('');
-$('links').addEventListener('click',e=>{const x=INFO[e.target.dataset.i];if(!x)return;$('it').textContent=x[0];$('ibody').innerHTML=x.slice(1).map(t=>`<p>${t}</p>`).join('')+`<p><bdi dir="ltr">${SITE.phone}</bdi></p>`;$('info').showModal()});
+const LAW={
+ship:['משלוחים ואיסוף','משלוחים לכפר מנדא וליישובים ליד, בכל יום ובכל שעה, כולל שבת.','בהזמנה בוחרים חלון של שלוש שעות. החנות מאשרת את המועד ואת מחיר המשלוח.','איסוף: כפר מנדא, כניסה ראשית, בניין הקסטיל.'],
+terms:['תקנון האתר','האתר שייך לקסטיל אונליין ומופעל על ידה. פרטי העסק מופיעים בתחתית האתר.','ההזמנה היא בקשה לקנייה. העסקה נסגרת כשהחנות מאשרת את המלאי, המחיר והמועד.','המחירים בשקלים וכוללים מע״מ. מחיר המשלוח נקבע לפני אישור ההזמנה.','פירות, ירקות ומוצרים אחרים לפי משקל: המחיר באתר משוער. המחיר הסופי נקבע לפי השקילה בפועל, ומופיע בהזמנות שלי.','התמונות להמחשה. לפני שאוכלים, קוראים את הרכיבים והאלרגנים על האריזה.','מוצר שהחוק אוסר למכור לקטינים לא יימסר למי שעוד לא מלאו לו 18.','מועדון הלקוחות: ההצטרפות חינם. מתנות ניתנות לפי מספר הקניות שהושלמו, כמו שמופיע בחשבון. ביטול הזמנה מחזיר את המתנה לחשבון.'],
+cancel:['ביטול עסקה','אפשר לבטל קנייה מהאתר מרגע ההזמנה ועד 14 ימים אחרי קבלת המוצר או מסמך פרטי העסקה, לפי המאוחר.','אם הביטול לא בגלל פגם, החנות יכולה לגבות דמי ביטול של עד 5% ממחיר הקנייה או 100 שקלים, הנמוך מביניהם. בביטול בגלל פגם, אי התאמה או איחור אין דמי ביטול.','הכסף מוחזר בתוך 14 ימים מהודעת הביטול.','אין זכות ביטול על מזון ומוצרים שמתקלקלים מהר, ועל מוצרים נוספים שהחוק קובע.','לאנשים עם מוגבלות, לאזרחים ותיקים ולעולים חדשים יש בחוק זכות ביטול ארוכה יותר, בתנאים מסוימים.'],
+privacy:['פרטיות','בהזמנה נשמרים השם, הטלפון, הכתובת ופרטי ההזמנה, כדי להכין, למסור ולתת שירות. אין חובה בחוק למסור אותם, אבל בלעדיהם אי אפשר להזמין.','כל מי שמזמין נשמר ברשימת הלקוחות של החנות עם ההזמנות שלו. בלי אישור נפרד לא נשלחות אליו פרסומות.','מי שמצטרף למועדון: נשמרים גם הסל שלא הושלם והמתנות. בכניסה עם Google או Apple מתקבלים מהם השם והמייל בלבד. אפשר למחוק את החשבון בכל עת בעמוד ההזמנות שלי.','הצוות רואה רק מה שצריך לתפקיד שלו. השליח רואה את המשלוחים בלבד. הפרטים לא נמכרים ולא מועברים לפרסום.','אפשר לבקש לראות, לתקן או למחוק את הפרטים שלכם: מתקשרים לחנות. יש מסמכים שהחוק מחייב את החנות לשמור.','האתר לא מבקש פרטי אשראי. הרשימה השמורה נמצאת בדפדפן שלכם בלבד.'],
+access:['נגישות','אפשר להשתמש באתר במקלדת, בטלפון ובמחשב, בעברית ובערבית. הטקסטים והכפתורים נבדקו לניגודיות.','עדיין לא נעשתה לאתר בדיקה של מורשה נגישות, ויכול להיות שיש חלקים פחות נגישים.','משהו לא נגיש לכם? התקשרו, ונקבל את ההזמנה בטלפון ונתקן.']};
+function law(k){const x=LAW[k];if(!x)return;$('it').textContent=x[0];$('ibody').innerHTML=x.slice(1).map(t=>`<p>${t}</p>`).join('')+(k==='cancel'&&club?`<h3>לביטול כאן באתר</h3><form id="cform" novalidate><label for="c-no">מספר הזמנה</label><input id="c-no" maxlength="10" dir="ltr" autocomplete="off"><label for="c-ph">הטלפון שבהזמנה</label><input id="c-ph" type="tel" maxlength="20" dir="ltr"><label for="c-why">סיבה, לא חובה</label><textarea id="c-why" rows="2" maxlength="300"></textarea><p class="bad" id="c-msg" role="status"></p><button class="main-btn">שליחת בקשת ביטול</button></form>`:'')+`<p><span>טלפון החנות</span>: <bdi dir="ltr">${SITE.phone}</bdi></p>`;if(!$('info').open)$('info').showModal();$('info').scrollTop=0}
+document.addEventListener('click',e=>{const k=e.target.dataset?.law;if(k){e.preventDefault();law(k)}});
+$('ibody').addEventListener('submit',async e=>{e.preventDefault();const b=e.target.querySelector('.main-btn'),m=$('c-msg');if(b.disabled)return;b.disabled=true;m.textContent='';try{const a=await club.cancel({no:$('c-no').value.trim(),phone:$('c-ph').value,reason:$('c-why').value.trim()});m.textContent=a.done?'ההזמנה בוטלה.':'בקשת הביטול התקבלה. החנות תחזור אליכם.'}catch(x){m.textContent=x?.message||'אין תשובה מהשרת. נסו שוב.'}b.disabled=false});
+$('links').innerHTML=Object.keys(LAW).map(k=>`<button data-law="${k}">${LAW[k][0]}</button>`).join('');
+/* ===== אישור הזמנה ===== */
+function receipt(v,it,sum,ans){const dis=ans?.discount||0,gf=ans?.gifts||[];$('receipt').innerHTML=`<ul>${it.map(x=>`<li><span>${qn(x)} <span>${esc(x.name)}</span></span><b>${nis(x.sum)}</b></li>`).join('')}${dis?`<li><span>הנחת מועדון</span><b>−${nis(dis)}</b></li>`:''}</ul><p class="tot"><span>סך הכול</span> ${nis(ans?.total??sum)}</p>${it.some(x=>x.kg)?'<p class="est">במוצרים לפי משקל המחיר משוער. המחיר הסופי לפי השקילה.</p>':''}${gf.map(g=>`<p class="gift"><span>מתנת המועדון</span>: <span>${esc(g)}</span></p>`).join('')}<p><span>${v.way==='משלוח'?'משלוח':'איסוף מהחנות'}</span>: <span>${esc(when({slot:v.slot,slotAt:SLOT[v.slot]},lang==='ar'))}</span></p>${v.addr?`<p>${esc(v.addr)}</p>`:`<p>${esc(SITE.address)}</p>`}<p><span>טלפון החנות</span>: <bdi dir="ltr">${SITE.phone}</bdi></p>`}
+/* הודעת וואטסאפ מוכנה ללקוח. נשלחת רק כשהעובד לוחץ על שליחה בוואטסאפ */
+function wa(o,ready){const d=o.d,ar=d.lang==='ar',t=x=>ar?tr(String(x)):String(x),ph=String(d.phone||'').replace(/\D/g,'').replace(/^0/,'972'),sh=d.way==='משלוח',L=[];
+ L.push(ar?`مرحبًا ${d.name}، ${ready?`طلبكم ${d.no} جاهز للاستلام`:`تم تأكيد طلبكم ${d.no}`} في ${tr(SITE.name)}.`:`שלום ${d.name}, הזמנה ${d.no} ${ready?'מוכנה לאיסוף':'אושרה'} ב${SITE.name}.`);
+ if(!ready){L.push('',...(d.items||[]).map(x=>`${x.n} ${x.kg?t('ק״ג'):'×'} ${t(x.name)}`),...(d.gifts||[]).map(g=>`${ar?'هدية':'מתנה'}: ${g}`),'',`${ar?'المجموع':'סך הכול'}: ${nis(+d.total||0)}`,`${ar?(sh?'توصيل':'استلام من المتجر'):d.way}: ${when(d,ar)}`)}
+ if(!sh)L.push(t(SITE.address));
+ if(location.protocol==='https:'&&window.KASTIL)L.push('',`${ar?'لمتابعة الطلب':'למעקב אחרי ההזמנה'}: ${location.origin}/#orders`);
+ return`https://wa.me/${ph}?text=${encodeURIComponent(L.join('\n'))}`}
+const when=(d,ar)=>{if(!ar||!d.slotAt)return d.slot||'';const a=new Date(d.slotAt),h=String(d.slot||'').split(', ').pop();return a.toLocaleDateString('ar-u-nu-latn',{weekday:'long',day:'numeric',month:'numeric'})+', '+h};
+const waBtn=(o,ready)=>`<a class="wa" href="${esc(wa(o,ready))}" target="_blank" rel="noopener">${ready?'הודעה: מוכנה לאיסוף':'שליחת אישור בוואטסאפ'}</a>`;
+
+/* ===== ההזמנות שלי ומועדון הלקוחות ===== */
+let club=null,member=null,seenOrders='',formMode='join';
+const ids=()=>{try{const a=JSON.parse(localStorage.getItem('mine'));return Array.isArray(a)?a.filter(x=>/^[\w-]{1,64}$/.test(x)).slice(0,20):[]}catch{return[]}};
+const remember=id=>{try{localStorage.setItem('mine',JSON.stringify([id,...ids().filter(x=>x!==id)].slice(0,20)))}catch{}};
+const ready2=Promise.resolve(window.claude?.use?.('member')).then(async c=>{club=c||null;if(club)member=await club.me().catch(()=>null);if(member){fillMe();takeCart();draw()}}).catch(()=>{}).then(()=>afterLogin());
+function takeCart(){if(!Object.keys(cart).length&&member?.cart)load(member.cart)}
+function fillMe(){for(const[k,v]of[['name',member.name],['phone',member.phone],['addr',member.addr]])if(!$(k).value&&v)$(k).value=v}
+const LABEL=o=>o.status==='חדשה'?'ההזמנה התקבלה':o.status==='בטיפול'?'ההזמנה בהכנה':o.status==='מוכנה'?(o.way==='משלוח'?'מוכנה, מחכה לשליח':'מוכנה לאיסוף'):o.status==='בדרך'?'בדרך אליכם':o.status==='הושלמה'?(o.way==='משלוח'?'נמסרה':'נאספה'):'ההזמנה בוטלה';
+const ordCard=o=>{const sh=o.way==='משלוח',live=!['הושלמה','בוטלה'].includes(o.status),at={'חדשה':0,'בטיפול':1,'מוכנה':sh?1:2,'בדרך':2,'הושלמה':3}[o.status];
+ return`<article class="ord ${live?'now':''}"><header><h3>${'הזמנה '+esc(o.no)}</h3><b>${nis(+o.total||0)}</b></header><small>${esc(new Date(o.at).toLocaleString(lang==='ar'?'ar-u-nu-latn':'he-IL',{dateStyle:'medium',timeStyle:'short'}))}</small><p class="st">${LABEL(o)}</p>${live?`<ol class="steps">${(sh?['התקבלה','בהכנה','בדרך','נמסרה']:['התקבלה','בהכנה','מוכנה','נאספה']).map((t,i)=>`<li class="${i<=at?'on':''}">${t}</li>`).join('')}</ol><p><span>${sh?'משלוח':'איסוף מהחנות'}</span>: <span>${esc(when(o,lang==='ar'))}</span></p>`:''}<details ${live?'open':''}><summary>תכולת ההזמנה</summary><ul>${(Array.isArray(o.items)?o.items:[]).map(x=>`<li>${qn(x)} <span>${esc(x.name)}</span>${x.note?` <small>${esc(x.note)}</small>`:''}</li>`).join('')}</ul></details>${o.est&&live?'<p class="est">המחיר הסופי לפי השקילה.</p>':''}${(o.gifts||[]).map(g=>`<p class="gift"><span>מתנת המועדון</span>: <span>${esc(g)}</span></p>`).join('')}${o.cancelReq?'<p class="st">בקשת הביטול התקבלה</p>':''}<div class="acts"><button data-again="${esc(o.id)}">להזמין שוב</button>${club&&o.status!=='בוטלה'&&!o.cancelReq&&(live||Date.now()-(o.doneAt||o.at)<14*864e5)?`<button data-stop="${esc(o.id)}">ביטול ההזמנה</button>`:''}</div></article>`};
+let myOrders=[];
+async function mine(){await ready2;let a=[];
+ try{if(club){a=await club.track(ids());if(member)a=[...await club.orders(),...a]}else{const d=db||await limit(database,15000);a=d?(await Promise.all(ids().map(i=>d.doc('orders/'+i).get().catch(()=>null)))).map((x,i)=>x?.exists?{...x.data(),id:ids()[i]}:null).filter(Boolean):[]}}
+ catch(x){if(!myOrders.length)$('mylist').innerHTML='<p>לא הצלחנו לטעון את ההזמנות. ננסה שוב בעוד רגע.</p>';box('myclub');return}
+ a=[...new Map(a.map(o=>[o.id,o])).values()].sort((x,y)=>y.at-x.at);const k=lang+JSON.stringify(a);if(k!==seenOrders||!$('mylist').innerHTML){seenOrders=k;myOrders=a;const live=a.filter(o=>!['הושלמה','בוטלה'].includes(o.status)),old=a.filter(o=>!live.includes(o));
+  $('mylist').innerHTML=(live.map(ordCard).join('')+(old.length?`<h2 class="grp">הזמנות קודמות</h2>${old.map(ordCard).join('')}`:''))||'<p>עוד אין כאן הזמנות.</p>'}
+ box('myclub')}
+setInterval(()=>{if(view==='orders'&&!document.hidden&&!$('q').value)mine()},15000);
+$('mylist').addEventListener('click',async e=>{const sb=e.target.closest('[data-stop]');if(sb){if(!sb.dataset.sure){sb.dataset.sure=1;sb.textContent='ללחוץ שוב לביטול';return}sb.disabled=true;try{await club.cancel({id:sb.dataset.stop,reason:''});seenOrders='';mine()}catch(x){sb.disabled=false;sb.textContent=x?.message||'אין תשובה מהשרת. נסו שוב.'}return}const o=myOrders.find(x=>x.id===e.target.dataset.again);if(!o)return;for(const x of o.items)if(all.has(x.id)&&!all.get(x.id).hidden)cart[x.id]=all.get(x.id).kg?Math.max(.5,Math.round(x.n*2)/2):Math.min(99,Math.max(1,Math.round(x.n)));draw();openCart()});
+/* טופס המועדון: בסוף ההזמנה ובעמוד ההזמנות */
+let clubOrder='';
+function box(where,force){const b=$(where);if(!club){b.innerHTML='';return}const st=member?'m'+member.id:formMode;if(!force&&b.dataset.st===st+lang)return;b.dataset.st=st+lang;const q=where;
+ if(member){b.innerHTML=`<div class="club"><h2>${esc(member.name)}</h2><p>חברים במועדון הלקוחות</p>${where==='joinbox'?'<p>ההזמנה נשמרה בחשבון שלכם.</p>':`<label class="check"><input type="checkbox" id="${q}-mk" ${member.marketing?'checked':''}> לקבל מבצעים בהודעות</label><p class="bad" role="status"></p>${(member.rewards||[]).map(w=>`<div class="prog"><b>${esc(gname(w))}</b> ${w.ready?'<span>מחכה לכם בהזמנה הבאה</span>':w.left===1?'<span>עוד קנייה אחת</span>':`<span>עוד ${w.left} קניות</span>`}<div><i style="width:${w.ready?100:Math.round((w.at-w.left)/w.at*100)}%"></i></div>${w.min?`<small>נספרות קניות מ-${nis(w.min)}</small>`:''}</div>`).join('')}<button class="lnk" data-do="out">יציאה מהחשבון</button><details><summary>מחיקת החשבון</summary><p>החשבון, הסל השמור והמתנות יימחקו. הזמנות שכבר נשלחו נשארות אצל החנות.</p>${member.oauth?'':`<label for="${q}-d">סיסמה</label><input id="${q}-d" type="password" autocomplete="current-password">`}<button class="lnk" data-do="wipe">מחיקת החשבון</button></details>`}</div>`;return}
+ const j=formMode==='join',ask=where==='myclub'||!j;
+ b.innerHTML=`<form class="club" novalidate><h2>${j?'מצטרפים למועדון הלקוחות':'כניסה למועדון'}</h2><p>${j?'בוחרים סיסמה, ורואים סטטוס והזמנות קודמות מכל מכשיר.':'עם הטלפון או המייל, והסיסמה שבחרתם.'}</p>${oaBtns('orders')}${ask&&j?`<label for="${q}-n">שם מלא</label><input id="${q}-n" autocomplete="name" maxlength="80">`:''}<label for="${q}-t">טלפון או מייל</label><input id="${q}-t" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="120" dir="ltr"><label for="${q}-p">${j?'סיסמה, 8 תווים לפחות':'סיסמה'}</label><input id="${q}-p" type="password" autocomplete="${j?'new-password':'current-password'}" maxlength="200">${j?`<label class="check"><input type="checkbox" id="${q}-mk"> לקבל מבצעים בהודעות. לא חובה, ואפשר לבטל בכל עת.</label>`:''}<p class="bad" role="alert"></p><button class="main-btn">${j?'הצטרפות':'כניסה'}</button><button type="button" class="lnk" data-do="swap">${j?'כבר חברים? כניסה':'עוד לא חברים? הצטרפות'}</button>${j?'':'<p>שכחתם סיסמה? התקשרו לחנות.</p>'}</form>`;
+ const v=(k,x)=>{const e=$(q+k);if(e)e.value=x};v('-n',$('name').value);v('-t',$('phone').value)}
+const offer=id=>{clubOrder=id;formMode='join';box('joinbox',true)};
+for(const where of['joinbox','myclub']){const b=$(where),g=k=>$(where+k),say=t=>{const e=b.querySelector('.bad');if(e)e.textContent=t};
+ b.addEventListener('submit',async e=>{e.preventDefault();const j=formMode==='join',btn=b.querySelector('.main-btn');if(btn.disabled)return;btn.disabled=true;say('');
+  try{const o={login:g('-t').value,pass:g('-p').value,orders:[...new Set([clubOrder,...ids()])].filter(Boolean)};member=j?await club.join({...o,name:(g('-n')||$('name')).value,marketing:g('-mk').checked}):await club.login(o);fillMe();takeCart();draw();seenOrders='';box('joinbox',true);box('myclub',true);if(view==='orders')mine()}
+  catch(x){say(x?.message||'אין תשובה מהשרת. נסו שוב.')}btn.disabled=false});
+ b.addEventListener('click',async e=>{const d=e.target.dataset.do;if(d==='swap'){formMode=formMode==='join'?'login':'join';box(where,true)}
+  if(d==='out'||d==='wipe'){try{if(d==='wipe')await club.remove(g('-d')?.value||'');else await club.logout();member=null;cartWas='';try{localStorage.removeItem('mine')}catch{}for(const k of['name','phone','addr'])$(k).value='';formMode='login';seenOrders='';myOrders=[];$('mylist').innerHTML='';box('myclub',true);draw();mine()}catch(x){say(x?.message||'אין תשובה מהשרת. נסו שוב.')}}});
+ b.addEventListener('change',async e=>{if(member&&e.target.id===where+'-mk'){const v=e.target.checked;try{await club.save({marketing:v});member.marketing=v;say('נשמר.')}catch{e.target.checked=!v;say('העדכון לא נשמר. נסו שוב.')}}})}
+$('track').addEventListener('click',()=>{$('cart').close();if(location.hash==='#orders')route();else location.hash='#orders'});
+
 $('again').addEventListener('click',()=>{try{load(JSON.parse(localStorage.getItem('last')))}catch{}draw()});
 const openCart=()=>{$('done').hidden=true;draw();slots();$('cart').showModal()};$('open').addEventListener('click',openCart);$('checkout').addEventListener('click',openCart);$('pay').addEventListener('click',openCart);$('mcart').addEventListener('click',openCart);
 $('close').addEventListener('click',()=>$('cart').close());
@@ -537,19 +659,22 @@ const database=Promise.race([Promise.resolve(window.claude?.use?.('db')).catch((
 const limit=(p,ms)=>Promise.race([p,new Promise((_,n)=>setTimeout(n,ms,{code:'timeout'}))]);
 $('form').addEventListener('submit',async e=>{
  e.preventDefault();if(sending||!rows().length)return;
+ if(!$('terms').checked)return fail('כדי להזמין צריך לאשר את התקנון.','terms');
  const v=Object.fromEntries(FIELDS.map(i=>[i,$(i).value.trim()])),digits=v.phone.replace(/\D/g,'');
  if(!v.name)return fail('חסר שם.','name');
  if(digits.length<9||digits.length>15)return fail('מספר הטלפון לא תקין.','phone');
  if(v.way==='משלוח'&&!v.addr)return fail('חסרה כתובת למשלוח.','addr');
  if(v.way!=='משלוח')v.addr='';
+ if(needAcct()&&$('ac-pass').value.length<(acMode==='join'?8:1))return fail(acMode==='join'?'בחרו סיסמה באורך 8 תווים לפחות.':'חסרה סיסמה.','ac-pass');
  sending=true;$('send').disabled=true;$('send').textContent='שולח...';fail('');
- const items=rows().map(x=>({id:x.id,name:x.name,unit:x.unit,dep:x.dep.name,price:x.price,n:x.n,sum:Math.round(cost(x,x.n)*100)/100})),sum=Math.round(total()*100)/100;
+ const items=rows().map(x=>({id:x.id,name:x.name,unit:x.unit,dep:x.dep.name,price:x.price,n:x.n,sum:Math.round(cost(x,x.n)*100)/100,...(x.deal?{deal:x.deal}:{}),...(x.kg?{kg:true}:{}),...(x.sku?{sku:x.sku}:{}),...(inotes[x.id]?.trim()?{note:inotes[x.id].trim()}:{})})),sum=Math.round(total()*100)/100;
  try{
   const d=db||await limit(database,15000);if(!d)throw{code:'none'};
+  if(needAcct())await signUp(v);
   ref=ref||d.collection('orders').doc();
   const no=ref.id.replace(/[^a-z0-9]/gi,'').slice(-6).toUpperCase();
-  await limit(ref.set({no,at:Date.now(),...v,items,total:sum,lang,slotAt:SLOT[v.slot]||0,status:'חדשה'}),20000);
-  ref=null;try{localStorage.setItem('last',JSON.stringify(cart))}catch{}cart={};$('no').textContent=no;$('done').hidden=false;$('note').value='';draw();
+  const rid=ref.id,ans=await limit(ref.set({no,at:Date.now(),...v,items,total:sum,terms:true,...(items.some(x=>x.kg)?{est:true}:{}),lang,slotAt:SLOT[v.slot]||0,status:'חדשה'}),20000);
+  ref=null;try{localStorage.setItem('last',JSON.stringify(cart))}catch{}cart={};$('no').textContent=no;$('done').hidden=false;$('note').value='';remember(rid);offer(rid);receipt(v,items,sum,ans);for(const k in inotes)delete inotes[k];$('terms').checked=false;if(member)club.me().then(m=>{member=m||member;cartWas='{}';draw();box('myclub',true)}).catch(()=>{});draw();
  }catch(x){fail(x?.code==='refused'&&x.message?x.message:x?.code==='timeout'||x?.code==='unavailable'?'אין תשובה מהשרת. הסל נשמר, אפשר לנסות שוב.':'אי אפשר לקלוט הזמנות בצפייה הזאת. ההזמנה לא נשלחה והסל נשמר.')}
  sending=false;$('send').disabled=false;$('send').textContent='שליחת ההזמנה'});
 
@@ -562,12 +687,12 @@ function orders(){
  $('orders').replaceChildren(...show.map(({id,d})=>{
   const a=el('article',null,'order'),h=el('h3'),u=el('ul'),s=el('select');
   h.append(el('span','הזמנה '+d.no),el('span',nis(+d.total||0)));
-  (Array.isArray(d.items)?d.items:[]).forEach(x=>u.append(el('li',`${x.n} × ${x.name}, ${x.unit} (${x.dep})`)));
+  (Array.isArray(d.items)?d.items:[]).forEach(x=>u.append(el('li',`${x.n} ${x.kg?'ק״ג':'×'} ${x.name}${x.kg?'':', '+x.unit} (${x.dep})${x.note?'. הערה: '+x.note:''}`)));
   STATUS.forEach(t=>s.append(new Option(t,t,false,t===d.status)));s.setAttribute('aria-label','מצב הזמנה '+d.no);
-  s.onchange=async()=>{s.disabled=true;await move(id,s.value==='הושלמה'?{status:s.value,doneAt:Date.now()}:{status:s.value});s.disabled=false};
+  s.onchange=async()=>{s.disabled=true;if(d.est&&['מוכנה','בדרך','הושלמה'].includes(s.value)){$('amsg').textContent='קודם צריך לשקול את המוצרים, בדף המחסן.';s.value=d.status;s.disabled=false;return}await move(id,s.value==='הושלמה'?{status:s.value,doneAt:Date.now()}:{status:s.value});s.disabled=false};
   a.append(h,el('p',new Date(d.at).toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'})),el('p',`${d.name}, ${d.phone}`),el('p',d.way+(d.addr?': '+d.addr:'')));
   if(d.slot)a.append(el('p','מועד: '+d.slot));if(d.miss)a.append(el('p','אם מוצר חסר: '+d.miss));
-  if(d.lang==='ar')a.append(el('p','הלקוח הזמין בערבית'));if(d.note)a.append(el('p','הערות: '+d.note));a.append(u,s);return a}));
+  if(d.cancelReq||d.byCustomer)a.append(el('p',d.byCustomer?'הלקוח ביטל את ההזמנה':'הלקוח ביקש ביטול','tag no'));if(d.gifts?.length)a.append(el('p','מתנה: '+d.gifts.join(', '),'tag low'));if(d.discount)a.append(el('p','הנחת מועדון: '+nis(d.discount)));if(d.lang==='ar')a.append(el('p','הלקוח הזמין בערבית'));if(d.note)a.append(el('p','הערות: '+d.note));a.append(u,s);return a}));
  if(!show.length)$('orders').append(el('p','אין הזמנות במצב הזה.'))}
 function listen(){if(sub||!db)return;sub=true;
  $('amsg').textContent='טוען הזמנות...';
@@ -583,25 +708,27 @@ async function outSync(){if(window.KASTIL)return;const o=Object.keys(stock).filt
 /* מלאי יורד כשהזמנה מוכנה, וחוזר אם מבטלים */
 async function move(id,patch){const o=list.find(x=>x.id===id);if(!o||working.has(id))return;
  if(!ready){oops();return}working.add(id);staff();
- const d=o.d,took=['מוכנה','בדרך','הושלמה'].includes(patch.status),p={...patch};if(took!==!!d.stocked)p.stocked=took;
+ const d=o.d,took=['מוכנה','בדרך','הושלמה'].includes(patch.status),p={...patch};if(took!==!!d.stocked)p.stocked=took;let its=d.items||[];
+ if(p.weights&&!window.KASTIL){its=its.map(x=>{if(!x.kg)return x;const g=p.weights[x.id];return{...x,asked:x.n,n:g,sum:Math.round(cost(x,g)*100)/100}});p.items=its;p.total=Math.round(its.reduce((t,x)=>t+x.sum,0)*100)/100;p.est=false;delete p.weights}
  try{await db.doc('orders/'+id).update(p);$('smsg').textContent='';
-  if('stocked'in p&&!window.KASTIL){for(const x of d.items||[]){const s=stock[x.id];if(s?.qty==null)continue;const n={...s,qty:s.qty+(took?-x.n:x.n)};stock[x.id]=n;await db.doc('stock/'+x.id).set(n)}await outSync()}}
+  if('stocked'in p&&!window.KASTIL){for(const x of its){const s=stock[x.id];if(s?.qty==null)continue;const n={...s,qty:Math.round((s.qty+(took?-x.n:x.n))*1000)/1000};stock[x.id]=n;await db.doc('stock/'+x.id).set(n)}await outSync()}}
  catch{oops()}
  working.delete(id);staff()}
 
 /* ===== דף המחסן ===== */
 let wtab='s',late=false;
-const plain=x=>({name:x.name,ar:saved[x.id]?.ar??AR[x.name]??'',dep:x.dep.id,cat:x.cat,unit:x.unit,price:x.price,dn:x.deal?.[0]||0,dp:x.deal?.[1]||0,img:x.img||'',hidden:!!x.hidden,at:Date.now()});
+const plain=x=>({name:x.name,ar:saved[x.id]?.ar??AR[x.name]??'',dep:x.dep.id,cat:x.cat,unit:x.unit,price:x.price,dn:x.deal?.[0]||0,dp:x.deal?.[1]||0,img:x.img||'',more:x.more||[],kg:!!x.kg,sku:x.sku||'',note:x.note||'',noteAr:x.noteAr||'',hidden:!!x.hidden,at:Date.now()});
 const lack=x=>{const s=stock[x.id];return s?.qty==null?'':s.qty<=0?'no':s.qty<=(s.min||0)?'low':'fine'};
 const stat=(a)=>a.map(([t,v,w])=>`<div class="${w?'warn':''}"><dt>${t}</dt><dd>${v}</dd></div>`).join('');
 function gain(x){const c=stock[x.id]?.cost;if(!c)return'<small>רווח ליחידה</small>—';const g=x.price-c,b=x.deal&&x.deal[1]/x.deal[0]<c;return`<small>רווח ליחידה</small><b>${nis(Math.round(g*100)/100)}</b> <bdi>${Math.round(g/x.price*100)}%</bdi>${g<0||b?`<br><span class="tag no">${g<0?'מחיר בהפסד':'המבצע בהפסד'}</span>`:''}`}
 function rowsW(){const w=$('wq').value.trim(),dp=$('wstore').value,a=[...all.values()].filter(x=>saved[x.id]||!x.hidden);
  const lows=a.filter(x=>lack(x)==='low').length,none=a.filter(x=>lack(x)==='no').length,val=a.reduce((t,x)=>t+Math.max(0,stock[x.id]?.qty||0)*(stock[x.id]?.cost||0),0);
  $('wstats').innerHTML=stat([['מוצרים',a.length],['עומד להיגמר',lows,lows],['אזל',none,none],['שווי המלאי בקנייה',nis(Math.round(val))]]);
- const v=a.filter(x=>(!dp||x.dep.id===dp)&&(!$('wlow').checked||['no','low'].includes(lack(x)))&&[x.name,tr(x.name),x.cat].join(' ').includes(w));
+ const v=a.filter(x=>(!dp||x.dep.id===dp)&&(!$('wlow').checked||['no','low'].includes(lack(x)))&&(x.sku&&x.sku===w||[x.name,tr(x.name),x.cat].join(' ').includes(w)));
  const T={no:'אזל',low:'עומד להיגמר',fine:'במלאי','':'לא נספר'};
- $('wrows').innerHTML=v.slice(0,150).map(x=>{const q=stock[x.id]||{},i=esc(x.id),n=esc(x.name);return`<div class="wr" data-w="${i}">${pix(x)}<div class="nm">${n}<small>${esc(x.unit)}</small><span class="tag ${lack(x)}">${T[lack(x)]}</span></div><div class="qb"><label for="q-${i}">כמות במחסן</label><div class="qty"><button data-q="1" aria-label="הוספת ${n}">+</button><input id="q-${i}" data-k="qty" inputmode="decimal" value="${q.qty??''}"><button data-q="-1" aria-label="הפחתת ${n}">−</button></div></div><div class="f1"><label for="m-${i}">להתריע ב-</label><input id="m-${i}" data-k="min" inputmode="decimal" value="${q.min??''}"></div><div class="f2"><label for="c-${i}">מחיר קנייה</label><input id="c-${i}" data-k="cost" inputmode="decimal" value="${q.cost??''}"></div><div class="f3"><label for="s-${i}">מחיר מכירה</label><input id="s-${i}" data-k="price" inputmode="decimal" value="${x.price}"></div><div class="pf">${gain(x)}</div></div>`}).join('')+(v.length>150?'<p>מוצגים 150 מוצרים. חפשו כדי לצמצם.</p>':v.length?'':'<p>אין מוצרים להצגה.</p>')}
+ $('wrows').innerHTML=v.slice(0,150).map(x=>{const q=stock[x.id]||{},i=esc(x.id),n=esc(x.name);return`<div class="wr" data-w="${i}">${pix(x)}<div class="nm">${n}<small>${x.kg?'לפי משקל':esc(x.unit)}${x.sku?` <bdi dir="ltr">${esc(x.sku)}</bdi>`:''}</small><span class="tag ${lack(x)}">${T[lack(x)]}</span></div><div class="qb"><label for="q-${i}">כמות במחסן</label><div class="qty"><button data-q="1" aria-label="הוספת ${n}">+</button><input id="q-${i}" data-k="qty" inputmode="decimal" value="${q.qty??''}"><button data-q="-1" aria-label="הפחתת ${n}">−</button></div></div><div class="f1"><label for="m-${i}">להתריע ב-</label><input id="m-${i}" data-k="min" inputmode="decimal" value="${q.min??''}"></div><div class="f2"><label for="c-${i}">מחיר קנייה</label><input id="c-${i}" data-k="cost" inputmode="decimal" value="${q.cost??''}"></div><div class="f3"><label for="s-${i}">מחיר מכירה</label><input id="s-${i}" data-k="price" inputmode="decimal" value="${x.price}"></div><div class="pf">${gain(x)}</div><div class="mm"><label for="o-${i}">הערה פנימית, הלקוח לא רואה</label><input id="o-${i}" data-k="memo" maxlength="300" value="${esc(q.memo)}"></div></div>`}).join('')+(v.length>150?'<p>מוצגים 150 מוצרים. חפשו כדי לצמצם.</p>':v.length?'':'<p>אין מוצרים להצגה.</p>')}
 async function keep(id,k,v){const x=all.get(id);if(!x)return;$('smsg').textContent='';
+ if(k==='memo'){try{if(!ready)throw 0;const d={qty:null,min:null,cost:null,...stock[id],memo:v};stock[id]=d;await db.doc('stock/'+id).set(d)}catch{oops()}return}
  const n=v===''?null:num(v,NaN);if(n!==null&&!(n>=(k==='qty'?-9999:0)&&n<1e6)||k==='price'&&!(n>0)){$('smsg').textContent='המספר לא תקין ולא נשמר.';rowsW();return}
  try{if(k==='price'){const d={...plain(x),price:n};if(d.dn&&d.dp>=d.dn*n){d.dn=d.dp=0;$('smsg').textContent='המבצע בוטל כי הוא כבר לא זול מהמחיר הרגיל.'}await db.doc('products/'+id).set(d);saved[id]=d;merge()}
   else{if(!ready)throw 0;const d={qty:null,min:null,cost:null,...stock[id],[k]:n};stock[id]=d;await db.doc('stock/'+id).set(d);if(k==='qty')await outSync()}}catch{oops()}
@@ -612,20 +739,34 @@ $('wrows').addEventListener('focusout',()=>setTimeout(()=>{if(late)staff()},0));
 for(const i of['wq','wstore','wlow'])$(i).addEventListener('input',rowsW);
 $('wseg').addEventListener('click',e=>{if(e.target.dataset.t){wtab=e.target.dataset.t;staff()}});
 const due=(a,b)=>(a.d.slotAt||a.d.at)-(b.d.slotAt||b.d.at);
-const head=d=>`<h3><span>${'הזמנה '+esc(d.no)}</span><span>${nis(+d.total||0)}</span></h3><p>${esc(d.slot||'')}</p>`;
+const flag=d=>`${d.cancelReq?'<p><span class="tag no">הלקוח ביקש ביטול</span></p>':''}${(d.gifts||[]).map(g=>`<p class="gift"><span>להוסיף מתנה</span>: <span>${esc(g)}</span></p>`).join('')}`;
+const kilos={};
+const head=d=>`<h3><span>${'הזמנה '+esc(d.no)}</span><span>${nis(+d.total||0)}</span></h3><p>${esc(when(d,lang==='ar'))}</p>`;
 function picks(){const g=(t,a,f)=>a.length?`<h2 class="grp">${t} <bdi>${a.length}</bdi></h2>${a.map(f).join('')}`:'',on=s=>list.filter(o=>o.d.status===s).sort(due),dis=o=>working.has(o.id)?'disabled':'';
+ if(document.activeElement?.dataset.kg&&$('wpick').contains(document.activeElement))return;
  const todo=[...on('חדשה'),...on('בטיפול')].sort(due),pick=on('מוכנה').filter(o=>o.d.way!=='משלוח');
- $('wpick').innerHTML=(g('להכין',todo,o=>{const d=o.d,it=Array.isArray(d.items)?d.items:[],full=it.every((x,i)=>ticks.has(o.id+i));return`<article class="job ${d.status==='בטיפול'?'go':''}" data-j="${esc(o.id)}">${head(d)}<p><span class="tag fine">${esc(d.way)}</span> <span>${esc(d.name)}</span></p>${d.miss?`<p><span>אם מוצר חסר</span>: <span>${esc(d.miss)}</span></p>`:''}${d.note?`<p><span>הערות</span>: <span>${esc(d.note)}</span></p>`:''}<ul>${it.map((x,i)=>`<li><label><input type="checkbox" data-c="${i}" ${ticks.has(o.id+i)?'checked':''}><span><b>${esc(x.n)}</b> × <span>${esc(x.name)}</span>, <span>${esc(x.unit)}</span></span></label></li>`).join('')}</ul><div class="acts">${d.status==='חדשה'?`<button data-s="בטיפול" ${dis(o)}>התחלת הכנה</button>`:''}<button class="yes" data-s="מוכנה" ${full&&!dis(o)?'':'disabled'}>ההזמנה מוכנה</button></div></article>`})
- +g('מחכות לאיסוף על ידי הלקוח',pick,o=>`<article class="job" data-j="${esc(o.id)}">${head(o.d)}<p><span>${esc(o.d.name)}</span>, <bdi dir="ltr">${esc(o.d.phone)}</bdi></p><div class="acts"><button class="yes" data-s="הושלמה" ${dis(o)}>הלקוח אסף</button></div></article>`))||'<p>אין הזמנות להכנה.</p>'}
+ $('wpick').innerHTML=(g('להכין',todo,o=>{const d=o.d,it=Array.isArray(d.items)?d.items:[],full=it.every((x,i)=>x.kg?num(kilos[o.id+x.id])>0:ticks.has(o.id+i));return`<article class="job ${d.status==='בטיפול'?'go':''}" data-j="${esc(o.id)}">${head(d)}<p><span class="tag fine">${esc(d.way)}</span> <span>${esc(d.name)}</span></p>${d.miss?`<p><span>אם מוצר חסר</span>: <span>${esc(d.miss)}</span></p>`:''}${d.note?`<p><span>הערות</span>: <span>${esc(d.note)}</span></p>`:''}${flag(d)}<ul>${it.map((x,i)=>{const nt=x.note?`<small>${esc(x.note)}</small>`:'';return x.kg?`<li><label><span class="wl"><span>${qn(x)} <span>${esc(x.name)}</span></span>${nt}<small>משקל בפועל בקילו</small></span><input class="w" data-kg="${esc(x.id)}" inputmode="decimal" value="${esc(kilos[o.id+x.id])}" aria-label="משקל בפועל ${esc(x.name)}"></label></li>`:`<li><label><input type="checkbox" data-c="${i}" ${ticks.has(o.id+i)?'checked':''}><span>${qn(x)} <span>${esc(x.name)}</span>, <span>${esc(x.unit)}</span>${nt?' '+nt:''}</span></label></li>`}).join('')}</ul><div class="acts">${d.status==='חדשה'?`<button data-s="בטיפול" ${dis(o)}>התחלת הכנה</button>`:''}<button class="yes" data-s="מוכנה" ${full&&!dis(o)?'':'disabled'}>ההזמנה מוכנה</button>${waBtn(o)}</div></article>`})
+ +g('מחכות לאיסוף על ידי הלקוח',pick,o=>`<article class="job" data-j="${esc(o.id)}">${head(o.d)}<p><span>${esc(o.d.name)}</span>, <bdi dir="ltr">${esc(o.d.phone)}</bdi></p><div class="acts"><button class="yes" data-s="הושלמה" ${dis(o)}>הלקוח אסף</button>${waBtn(o,true)}</div></article>`))||'<p>אין הזמנות להכנה.</p>'}
+$('wpick').addEventListener('input',e=>{const k=e.target.dataset.kg;if(!k)return;const j=e.target.closest('.job');kilos[j.dataset.j+k]=e.target.value;const o=list.find(x=>x.id===j.dataset.j);j.querySelector('.yes').disabled=!o.d.items.every((x,i)=>x.kg?num(kilos[o.id+x.id])>0:ticks.has(o.id+i))});
 $('wpick').addEventListener('change',e=>{const c=e.target.dataset.c;if(c==null)return;const j=e.target.closest('.job').dataset.j;e.target.checked?ticks.add(j+c):ticks.delete(j+c);picks();[...$('wpick').querySelectorAll('.job')].find(x=>x.dataset.j===j)?.querySelector(`[data-c="${c}"]`)?.focus({preventScroll:true})});
-$('wpick').addEventListener('click',e=>{const s=e.target.dataset.s;if(s)move(e.target.closest('.job').dataset.j,s==='הושלמה'?{status:s,doneAt:Date.now()}:{status:s})});
+$('wpick').addEventListener('click',e=>{const s=e.target.dataset.s;if(!s)return;const j=e.target.closest('.job').dataset.j,o=list.find(x=>x.id===j);move(j,s==='הושלמה'?{status:s,doneAt:Date.now()}:s==='מוכנה'&&o.d.est?{status:s,weights:Object.fromEntries(o.d.items.filter(x=>x.kg).map(x=>[x.id,num(kilos[j+x.id])]))}:{status:s})});
+
+/* ===== ברקוד: סורק שמתחבר למחשב עובד כמו מקלדת, או מצלמת הטלפון ===== */
+function picked(code){for(const o of[...list.filter(o=>['בטיפול','חדשה'].includes(o.d.status))].sort((a,b)=>(b.d.status==='בטיפול')-(a.d.status==='בטיפול')||due(a,b))){const i=(o.d.items||[]).findIndex((x,i)=>(x.sku||all.get(x.id)?.sku)===code&&!x.kg&&!ticks.has(o.id+i));if(i>=0){ticks.add(o.id+i);picks();$('smsg').textContent=`סומן: ${o.d.items[i].name}, הזמנה ${o.d.no}`;return}}$('smsg').textContent='הברקוד לא מתאים למוצר שעוד לא סומן.'}
+function scanned(id,code){code=code.trim();if(!code)return;if(id==='pscan'){$('pscan').value='';picked(code)}else{$(id).value=code;if(id==='wq'){rowsW();const x=$('wrows').querySelector('[data-k=qty]');if($('wrows').children.length===1)x?.focus()}}}
+for(const i of['pscan','wq','p-sku'])$(i).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();scanned(i,e.target.value)}});
+let camS=null;const camOff=()=>{camS?.getTracks().forEach(t=>t.stop());camS=null};$('cam').addEventListener('close',camOff);
+document.addEventListener('click',async e=>{const id=e.target.dataset?.cam;if(!id)return;e.preventDefault();const v=$('cam').querySelector('video');$('cammsg').textContent='';$('cam').showModal();
+ if(!('BarcodeDetector'in window)||!navigator.mediaDevices){$('cammsg').textContent='הדפדפן הזה לא סורק במצלמה. אפשר ב-Chrome באנדרואיד, או עם סורק ברקוד שמחובר למחשב.';return}
+ try{camS=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'}});v.srcObject=camS;await v.play();const det=new BarcodeDetector();
+  const loop=async()=>{if(!camS)return;const c=await det.detect(v).catch(()=>[]);if(c[0]?.rawValue){$('cam').close();scanned(id,c[0].rawValue);return}setTimeout(loop,200)};loop()}catch{$('cammsg').textContent='אין גישה למצלמה. אשרו אותה בדפדפן ונסו שוב.'}});
 
 /* ===== דף השליח ===== */
 function rider(){const all=list.filter(o=>o.d.way==='משלוח'),on=s=>all.filter(o=>o.d.status===s).sort(due),t0=new Date().setHours(0,0,0,0),done=on('הושלמה').filter(o=>o.d.doneAt>=t0).sort((a,b)=>b.d.doneAt-a.d.doneAt),road=on('בדרך'),wait=on('מוכנה');
  const cash=done.filter(o=>o.d.paid==='מזומן').reduce((s,o)=>s+(+o.d.total||0),0);
  $('cstats').innerHTML=stat([['בדרך',road.length,road.length],['מוכנות לצאת',wait.length],['נמסרו היום',done.length],['מזומן שנאסף היום',nis(Math.round(cash*100)/100)]]);
  const job=o=>{const d=o.d,a=encodeURIComponent(d.addr||''),ph=String(d.phone||'').replace(/\D/g,''),go=d.status==='בדרך',x=working.has(o.id)?'disabled':'';
-  return`<article class="job ${go?'go':''}" data-j="${esc(o.id)}">${head(d)}<p class="addr">${esc(d.addr)}</p><p><span>${esc(d.name)}</span>, <bdi dir="ltr">${esc(d.phone)}</bdi></p>${d.note?`<p><span>הערות</span>: <span>${esc(d.note)}</span></p>`:''}${d.fail?`<p><span class="tag low">ניסיון קודם לא הצליח</span></p>`:''}<details><summary>תכולת ההזמנה</summary><ul>${(Array.isArray(d.items)?d.items:[]).map(x=>`<li>${esc(x.n)} × <span>${esc(x.name)}</span></li>`).join('')}</ul></details>
+  return`<article class="job ${go?'go':''}" data-j="${esc(o.id)}">${head(d)}<p class="addr">${esc(d.addr)}</p><p><span>${esc(d.name)}</span>, <bdi dir="ltr">${esc(d.phone)}</bdi></p>${d.note?`<p><span>הערות</span>: <span>${esc(d.note)}</span></p>`:''}${d.fail?`<p><span class="tag low">ניסיון קודם לא הצליח</span></p>`:''}<details><summary>תכולת ההזמנה</summary><ul>${(Array.isArray(d.items)?d.items:[]).map(x=>`<li>${qn(x)} <span>${esc(x.name)}</span></li>`).join('')}</ul></details>${flag(d)}
   <div class="acts"><a href="https://waze.com/ul?q=${a}&navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a><a href="https://www.google.com/maps/search/?api=1&query=${a}" target="_blank" rel="noopener">מפות Google</a><a href="tel:${ph}">התקשרות</a><a href="https://wa.me/${ph.replace(/^0/,'972')}" target="_blank" rel="noopener">וואטסאפ</a></div>
   <div class="acts">${go?`<button class="yes" data-s="cash" ${x}>נמסר, שולם במזומן</button><button class="yes" data-s="other" ${x}>נמסר, שולם אחרת</button><button data-s="fail" ${x}>לא נמסר</button>`:`<button class="yes" data-s="go" ${x}>יצאתי לדרך</button>`}</div></article>`};
  const g=(t,a,f)=>a.length?`<h2 class="grp">${t}</h2>${a.map(f).join('')}`:'';
@@ -637,7 +778,7 @@ function staff(){if(!STAFF.includes(view))return;
  if(!boss){$('smsg').textContent='הדף פתוח רק לצוות החנות.';return}
  if($('smsg').textContent&&!sub)$('smsg').textContent='';listen();
  if(view==='courier')return rider();
- document.querySelectorAll('#wseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===wtab));$('wstock').hidden=wtab!=='s';$('wpick').hidden=wtab!=='p';
+ document.querySelectorAll('#wseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===wtab));$('wstock').hidden=wtab!=='s';$('wpick').hidden=$('wscan').hidden=wtab!=='p';
  if(wtab==='p')return picks();
  late=$('wrows').contains(document.activeElement)&&document.activeElement.tagName==='INPUT';if(!late)rowsW()}
 
@@ -649,8 +790,10 @@ function plist(){const w=$('pq').value.trim();$('pform').hidden=true;$('plist').
  $('prows').innerHTML=[...all.values()].filter(x=>x.name.includes(w)).map(x=>`<button class="row ${x.hidden?'hid':''}" data-e="${esc(x.id)}">${pix(x)}<span>${esc(x.name)}<small>${esc(x.unit)}${saved[x.id]?'':' (דוגמה)'}${x.hidden?' (מוסתר)':''}</small></span><b>${nis(x.price)}</b></button>`).join('')}
 const cats=c=>{$('p-cat').replaceChildren(...Object.keys(CATS[$('p-dep').value]).map(k=>new Option(k,k)));if(c)$('p-cat').value=c};
 $('p-dep').replaceChildren(...DEPS.map(d=>new Option(d.name,d.id)));$('p-dep').addEventListener('change',()=>cats());
-function pedit(id){editing=id;const x=id?all.get(id):null,f={name:x?.name,ar:x&&(saved[id]?.ar??AR[x.name]),unit:x?.unit,price:x?.price,dn:x?.deal?.[0],dp:x?.deal?.[1]};
- for(const k in f)$('p-'+k).value=f[k]??'';$('p-dep').value=x?.dep.id||'super';cats(x?.cat);$('p-img').value='';$('p-hid').checked=!!x?.hidden;$('perr').textContent='';$('plist').hidden=true;$('pform').hidden=false;$('p-name').focus()}
+let pics=[];function showPics(){$('pimgs').innerHTML=pics.map((g,i)=>`<div><img src="/_blob/${g}" alt="תמונה ${i+1}"><button type="button" data-x="${i}">הסרה</button>${i?`<button type="button" data-first="${i}">לראשית</button>`:''}</div>`).join('')}
+$('pimgs').addEventListener('click',e=>{const d=e.target.dataset;if(d.x)pics.splice(d.x,1);else if(d.first)pics.unshift(...pics.splice(d.first,1));else return;showPics()});
+function pedit(id){editing=id;const x=id?all.get(id):null,f={sku:x?.sku,note:x?.note,noteAr:x?.noteAr,name:x?.name,ar:x&&(saved[id]?.ar??AR[x.name]),unit:x?.unit,price:x?.price,dn:x?.deal?.[0],dp:x?.deal?.[1]};
+ for(const k in f)$('p-'+k).value=f[k]??'';$('p-dep').value=x?.dep.id||'super';cats(x?.cat);$('p-img').value='';$('p-hid').checked=!!x?.hidden;$('p-kg').checked=saved[id]?!!x.kg:x?.unit==='ק״ג';pics=x?.img?[x.img,...(x.more||[])]:[];showPics();$('perr').textContent='';$('plist').hidden=true;$('pform').hidden=false;$('p-name').focus()}
 $('pnew').addEventListener('click',()=>pedit(null));$('pback').addEventListener('click',plist);$('pq').addEventListener('input',plist);
 $('prows').addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(b)pedit(b.dataset.e)});
 $('hideall').addEventListener('change',async e=>{const v=e.target.checked;try{await db.doc('settings/shop').set({hideAll:v})}catch{e.target.checked=!v;$('amsg').textContent='העדכון לא נשמר. נסו שוב.'}});
@@ -660,15 +803,19 @@ $('pform').addEventListener('submit',async e=>{e.preventDefault();if(busy)return
  if(!g('name'))return bad('חסר שם מוצר.','name');if(price<=0)return bad('חסר מחיר תקין.','price');
  if((dn>0)!==(dp>0))return bad('במבצע צריך למלא גם כמות וגם מחיר.','dn');if(dn>0&&dp>=dn*price)return bad('מחיר המבצע לא זול מהמחיר הרגיל.','dp');
  busy=true;$('psave').disabled=true;bad('שומר...');
- try{let img=saved[editing]?.img||'';const f=$('p-img').files[0];
-  if(f){let z;try{z=await shrink(f)}catch{throw Error('התמונה לא נפתחה. נסו קובץ JPG או PNG.')}const as=await window.claude.use('assets');if(!as)throw Error('אי אפשר להעלות תמונות בצפייה הזאת.');img=(await as.upload(z)).id}
-  const d=editing?db.doc('products/'+editing):db.collection('products').doc(),doc={name:g('name'),ar:g('ar'),dep:$('p-dep').value,cat:$('p-cat').value,unit:g('unit'),price,dn:dn>0?dn:0,dp:dn>0?dp:0,img,hidden:$('p-hid').checked,at:Date.now()};
+ try{const fs=[...$('p-img').files].slice(0,8-pics.length);
+  if(fs.length){const as=await window.claude.use('assets');if(!as)throw Error('אי אפשר להעלות תמונות בצפייה הזאת.');for(const f of fs){let z;try{z=await shrink(f)}catch{throw Error('התמונה לא נפתחה. נסו קובץ JPG או PNG.')}pics.push((await as.upload(z)).id)}$('p-img').value='';showPics()}
+  const img=pics[0]||'';
+  const d=editing?db.doc('products/'+editing):db.collection('products').doc(),doc={name:g('name'),ar:g('ar'),dep:$('p-dep').value,cat:$('p-cat').value,unit:g('unit'),price,dn:dn>0?dn:0,dp:dn>0?dp:0,img,more:pics.slice(1),kg:$('p-kg').checked,sku:g('sku').replace(/[^\w.-]/g,''),note:g('note'),noteAr:g('noteAr'),hidden:$('p-hid').checked,at:Date.now()};
   await d.set(doc);saved[d.id]=doc;merge();shop();plist();$('amsg').textContent='המוצר נשמר.'}
- catch(x){bad(x instanceof Error&&x.message?x.message:'המוצר לא נשמר. נסו שוב.')}
+ catch(x){bad((x instanceof Error||x?.code==='refused')&&x.message?x.message:'המוצר לא נשמר. נסו שוב.')}
  busy=false;$('psave').disabled=false});
 database.then(d=>{if(!d)return;const fresh=()=>{merge();$('sample').hidden=shown().every(x=>saved[x.id]);if(STAFF.includes(view))staff();else{const y=scrollY;shop();scrollTo({top:y,behavior:'instant'})}if($('admin').open&&!$('goods').hidden&&$('pform').hidden)plist()};
  d.collection('products').limit(1000).onSnapshot(q=>{const n=Object.fromEntries(q.docs.map(x=>[x.id,x.data()]));if(JSON.stringify(n)===JSON.stringify(saved))return;saved=n;fresh()},()=>{});
  d.doc('settings/stock').onSnapshot(x=>{const o=x.data()?.out;outs=new Set(Array.isArray(o)?o:[]);draw()},()=>{});
+ d.doc('settings/club').onSnapshot(x=>{must=x.data()?.must!==false;acct()},()=>{});
+ d.doc('settings/login').onSnapshot(x=>{signin=x.data()||{};acct();if(!member)box('myclub',true)},()=>{});
+ d.doc('settings/business').onSnapshot(x=>{const b=x.data()||{};$('biz').textContent=[b.name,b.num&&'מספר עוסק: '+b.num,b.email].filter(Boolean).join(', ')},()=>{});
  d.doc('settings/shop').onSnapshot(x=>{const v=!!x.data()?.hideAll;$('hideall').checked=v;if(v!==hideAll){hideAll=v;fresh()}},()=>{})});
 $('aclose').addEventListener('click',()=>$('admin').close());
 (async()=>{try{const u=await window.claude?.use?.('user');if(u&&await u.canEdit()&&await database)$('team').hidden=false,boss=true;if(STAFF.includes(view))staff()}catch{}})();
